@@ -1,0 +1,58 @@
+{
+  "synthetic": {
+    "exit_code": 0,
+    "command": [
+      "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/.venv/bin/python",
+      "-m",
+      "p3.research.tracker_benchmark",
+      "--output",
+      "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/synthetic.json"
+    ],
+    "log": "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/synthetic.log"
+  },
+  "image": {
+    "exit_code": 0,
+    "command": [
+      "./projects/project3/run.sh",
+      "run",
+      "artifacts/bus.jpg",
+      "--track",
+      "--simulate-follow",
+      "--target-id",
+      "1",
+      "--output",
+      "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/image"
+    ],
+    "log": "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/image.log"
+  },
+  "video": {
+    "exit_code": 0,
+    "command": [
+      "./projects/project3/run.sh",
+      "run",
+      "artifacts/inputs/usa.hevc",
+      "--track",
+      "--simulate-follow",
+      "--max-frames",
+      "300",
+      "--output",
+      "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/video"
+    ],
+    "log": "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/video.log"
+  },
+  "p2-regression": {
+    "exit_code": 0,
+    "command": [
+      "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project2/agent/.venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "projects/project2/agent",
+      "-p",
+      "*_tests.py",
+      "-v"
+    ],
+    "log": "/Users/2006wu/Desktop/ai-self-drive-car-ws/projects/project3/artifacts/branch-local-20261021-kn4kqmit/p2-regression.log"
+  }
+}

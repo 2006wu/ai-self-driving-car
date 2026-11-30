@@ -1,0 +1,4 @@
+{"angular": 0.0, "estop_reason": null, "faulted": false, "linear": 0.0, "reasons": ["rate_limited"], "sequence": 0, "source": "fixture", "timestamp": 0.0, "units": "body_normalized"}
+{"angular": 0.1, "estop_reason": null, "faulted": false, "linear": 0.1, "reasons": ["rate_limited"], "sequence": 1, "source": "fixture", "timestamp": 0.1, "units": "body_normalized"}
+{"angular": 0.0, "estop_reason": null, "faulted": false, "linear": 0.0, "reasons": ["supervisor_stop"], "sequence": 2, "source": "safety_supervisor", "timestamp": 0.2, "units": "body_normalized"}
+{"angular": 0.0, "estop_reason": null, "faulted": false, "linear": 0.0, "reasons": ["supervisor_stop"], "sequence": 3, "source": "safety_supervisor", "timestamp": 0.3, "units": "body_normalized"}

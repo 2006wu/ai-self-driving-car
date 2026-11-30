@@ -1,0 +1,6 @@
+Synthetic benchmark: PASS
+greedy_iou-image {'frames': 1, 'detections': 5, 'person_detections': 4, 'mean_inference_ms': 68.60887500079116, 'final_stop': 'PASS', 'decision_reasons': {'explicit_selection': 1}}
+greedy_iou-video {'frames': 300, 'detections': 1627, 'person_detections': 1, 'mean_inference_ms': 52.02660183659949, 'final_stop': 'PASS', 'decision_reasons': {'not_selected': 300}}
+kalman_iou-image {'frames': 1, 'detections': 5, 'person_detections': 4, 'mean_inference_ms': 45.24604199832538, 'final_stop': 'PASS', 'decision_reasons': {'explicit_selection': 1}}
+kalman_iou-video {'frames': 300, 'detections': 1627, 'person_detections': 1, 'mean_inference_ms': 44.40482653992755, 'final_stop': 'PASS', 'decision_reasons': {'not_selected': 300}}
+Docker integration smoke: PASS

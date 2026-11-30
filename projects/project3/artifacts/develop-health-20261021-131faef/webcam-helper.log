@@ -1,0 +1,24 @@
+[in#0 @ 0x91f01c000] Selected pixel format (yuv420p) is not supported by the input device.
+[in#0 @ 0x91f01c000] Supported pixel formats:
+[in#0 @ 0x91f01c000]   uyvy422
+[in#0 @ 0x91f01c000]   yuyv422
+[in#0 @ 0x91f01c000]   nv12
+[in#0 @ 0x91f01c000]   0rgb
+[in#0 @ 0x91f01c000]   bgr0
+[in#0 @ 0x91f01c000] Overriding selected pixel format to use uyvy422 instead.
+Input #0, avfoundation, from '0:none':
+  Duration: N/A, start: 176377.455080, bitrate: N/A
+  Stream #0:0: Video: rawvideo (UYVY / 0x59565955), uyvy422, 640x480, 120 tbr, 1000k tbn, start 176377.455080
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> mjpeg (native))
+Output #0, mpjpeg, to 'http://127.0.0.1:8081/':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: mjpeg, yuv422p(pc, progressive), 640x480, q=2-31, 200 kb/s, 15 fps, 15 tbn
+    Metadata:
+      encoder         : Lavc63.1.102 mjpeg
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=  177 fps=0.0 q=5.0 size=    3786KiB time=00:00:11.80 bitrate=2628.1kbits/s dup=168 drop=7 speed=23.6x elapsed=0:00:00.50    frame=  184 fps=184 q=5.0 size=    3952KiB time=00:00:12.26 bitrate=2639.3kbits/s dup=168 drop=14 speed=12.3x elapsed=0:00:01.00    frame=  192 fps=128 q=5.0 size=    4144KiB time=00:00:12.80 bitrate=2652.4kbits/s dup=168 drop=22 speed=8.52x elapsed=0:00:01.50    frame=  200 fps=100 q=5.0 size=    4337KiB time=00:00:13.33 bitrate=2664.6kbits/s dup=168 drop=30 speed=6.64x elapsed=0:00:02.00    frame=  207 fps= 82 q=5.0 size=    4506KiB time=00:00:13.80 bitrate=2674.7kbits/s dup=168 drop=37 speed=5.49x elapsed=0:00:02.51    frame=  215 fps= 71 q=5.0 size=    4698KiB time=00:00:14.33 bitrate=2685.3kbits/s dup=168 drop=45 speed=4.75x elapsed=0:00:03.01    frame=  222 fps= 63 q=5.0 size=    4868KiB time=00:00:14.80 bitrate=2694.5kbits/s dup=168 drop=52 speed= 4.2x elapsed=0:00:03.52    frame=  230 fps= 57 q=5.0 size=    5061KiB time=00:00:15.33 bitrate=2704.1kbits/s dup=168 drop=60 speed=3.81x elapsed=0:00:04.02    frame=  237 fps= 52 q=5.0 size=    5230KiB time=00:00:15.80 bitrate=2711.5kbits/s dup=168 drop=67 speed=3.49x elapsed=0:00:04.52    frame=  245 fps= 49 q=5.0 size=    5422KiB time=00:00:16.33 bitrate=2719.3kbits/s dup=168 drop=75 speed=3.25x elapsed=0:00:05.03    frame=  252 fps= 46 q=5.0 size=    5589KiB time=00:00:16.80 bitrate=2725.4kbits/s dup=168 drop=82 speed=3.03x elapsed=0:00:05.53    frame=  260 fps= 43 q=5.0 size=    5779KiB time=00:00:17.33 bitrate=2731.4kbits/s dup=168 drop=90 speed=2.87x elapsed=0:00:06.04    frame=  268 fps= 41 q=5.0 size=    5971KiB time=00:00:17.86 bitrate=2737.7kbits/s dup=168 drop=98 speed=2.73x elapsed=0:00:06.54    frame=  275 fps= 39 q=5.0 size=    6138KiB time=00:00:18.33 bitrate=2742.5kbits/s dup=168 drop=105 speed= 2.6x elapsed=0:00:07.05    frame=  283 fps= 37 q=5.0 size=    6327KiB time=00:00:18.86 bitrate=2747.2kbits/s dup=168 drop=113 speed= 2.5x elapsed=0:00:07.55    frame=  290 fps= 36 q=5.0 size=    6490KiB time=00:00:19.33 bitrate=2750.1kbits/s dup=168 drop=120 speed= 2.4x elapsed=0:00:08.05    frame=  298 fps= 35 q=5.0 size=    6678KiB time=00:00:19.86 bitrate=2753.8kbits/s dup=168 drop=128 speed=2.32x elapsed=0:00:08.55    frame=  305 fps= 34 q=5.0 size=    6841KiB time=00:00:20.33 bitrate=2756.1kbits/s dup=168 drop=135 speed=2.24x elapsed=0:00:09.06    frame=  313 fps= 33 q=5.0 size=    7025KiB time=00:00:20.86 bitrate=2758.1kbits/s dup=168 drop=143 speed=2.18x elapsed=0:00:09.56    frame=  320 fps= 32 q=5.0 size=    7187KiB time=00:00:21.33 bitrate=2759.8kbits/s dup=168 drop=150 speed=2.12x elapsed=0:00:10.07    frame=  328 fps= 31 q=5.0 size=    7372KiB time=00:00:21.86 bitrate=2761.7kbits/s dup=168 drop=158 speed=2.07x elapsed=0:00:10.57    frame=  335 fps= 30 q=5.0 size=    7526KiB time=00:00:22.33 bitrate=2760.5kbits/s dup=168 drop=165 speed=2.02x elapsed=0:00:11.07    frame=  343 fps= 30 q=5.0 size=    7702KiB time=00:00:22.86 bitrate=2759.4kbits/s dup=168 drop=173 speed=1.97x elapsed=0:00:11.57    [out#0/mpjpeg @ 0x91f106580] video:8045KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.273138%
+frame=  357 fps= 30 q=5.0 Lsize=    8067KiB time=00:00:23.80 bitrate=2776.6kbits/s dup=168 drop=179 speed=1.99x elapsed=0:00:11.97    
+Exiting normally, received signal 2.

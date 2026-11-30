@@ -1,0 +1,9 @@
+-e:1:158: warning: 'devices(for:)' was deprecated in macOS 10.15: Use AVCaptureDeviceDiscoverySession instead. [#DeprecatedDeclaration]
+1 | #sourceLocation(file: "-e", line: 1)
+2 | import AVFoundation; print("camera_authorization_raw=", AVCaptureDevice.authorizationStatus(for: .video).rawValue); print("camera_devices=", AVCaptureDevice.devices(for: .video).map { $0.localizedName })
+  |                                                                                                                                                              `- warning: 'devices(for:)' was deprecated in macOS 10.15: Use AVCaptureDeviceDiscoverySession instead. [#DeprecatedDeclaration]
+3 | 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+camera_authorization_raw= 0
+camera_devices= ["FaceTime HD相機", "Wu’s iPhone 相機"]

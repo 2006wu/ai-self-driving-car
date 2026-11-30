@@ -55,7 +55,7 @@ The existing wrappers remain equivalent: `./projects/project3/setup.sh`,
 
 Dependencies are pinned, not a wheel/hash lock or cross-platform guarantee.
 The required model is the original local
-`external/aJLL/bodyjim/yolov5n_flat.onnx` (not bundled in this checkout):
+`external/aJLL/bodyjim/yolov5n_flat.onnx` (included with the Report 3 evidence):
 SHA256 `bf667e5041e89ffaf1faa17c1ecbcf2d87729a514486a46c1996682342386031`.
 Missing model produces an error; no hidden downloads. CoreML is unavailable in
 the Linux container. CPU default uses one intra-op thread.
@@ -64,8 +64,8 @@ the Linux container. CPU default uses one intra-op thread.
 ## Inputs and reference
 
 The original `preview.png` is absent. A public Ultralytics sample is used for
-image/person smoke testing, not as labeled accuracy data. Download into ignored
-artifacts, from this component directory:
+image/person smoke testing, not as labeled accuracy data. Existing inputs and
+run artifacts are tracked for Report 3. To download the sample again, from this component directory:
 
 ```sh
 mkdir -p artifacts/reference artifacts/inputs
@@ -1090,7 +1090,7 @@ measurements and `report3_figures --output artifacts/...` for current figures.
 ### Regenerable large evidence files (not stored in git)
 
 To keep the repository small, these generated files (about 5.5 MB together) were
-removed from git on 2026-10-21. They are reproducible from local, gitignored inputs
+removed from git on 2026-10-21. They are reproducible from the preserved inputs
 under `projects/project3/artifacts/`, no test depends on them, and their original
 SHA-256 values remain in the tracked JSON evidence (`integrity.json`,
 `annotation-frames/index.json`, `checks.json`, `preservation-*.json`). Git history
@@ -1122,8 +1122,11 @@ sha256sum projects/project3/artifacts/regenerated/export-sample.jsonl   # expect
   --output projects/project3/artifacts/regenerated/milestone3-audit
 ```
 
-The `.gitignore` lists the removed paths so a regenerated copy is not re-committed
-by accident. Course deliverables (Report PDFs/PPTX) and the small sample bundles
+The existing local Report 3 artifacts, logs, model and reference sources were
+added to git on 2026-11-30. The removed files above were absent locally and were
+not regenerated during that upload. Environments, caches, `course-materials/`
+and its extracted `*.docx.txt` copies remain excluded.
+Course deliverables (Report PDFs/PPTX) and the small sample bundles
 (`usa-sample`, `usa-verified`, `image-sample`, each record file < 500 KB) stay in git.
 
 ## Safety boundaries

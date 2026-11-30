@@ -1,0 +1,42 @@
+{
+  "commit": "57b1c78",
+  "scope": "synthetic_kinematic_simulation_only",
+  "tests_passed": 233,
+  "pid_summary": {
+    "all_safety_pass": true,
+    "pid_wins": {
+      "centering_rms": 5,
+      "distance_rms_m": 4
+    },
+    "scenario_count": 6
+  },
+  "dataset_counts": {
+    "test": 2800,
+    "train": 14000,
+    "val": 2400
+  },
+  "split_episode_counts": {
+    "train": 70,
+    "val": 12,
+    "test": 14
+  },
+  "episode_splits_disjoint": true,
+  "closed_loop_episodes": 18,
+  "closed_loop": {
+    "bc": {
+      "all_safety_pass": true,
+      "min_distance_m": 0.7933744794211809,
+      "mean_centering_rms": 0.04892757664938549
+    },
+    "pid": {
+      "all_safety_pass": true,
+      "min_distance_m": 0.9,
+      "mean_centering_rms": 0.047217288221506476
+    },
+    "rule": {
+      "all_safety_pass": true,
+      "min_distance_m": 0.9,
+      "mean_centering_rms": 0.07809670584458844
+    }
+  }
+}

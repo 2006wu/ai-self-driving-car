@@ -1,0 +1,147 @@
+# Project 3 — native YOLO, evaluation and Run2 preparation
+
+See [requirements/source audit](../../docs/PROJECT3.md),
+[measured acceptance](evidence/STATUS.md), [hardware checklist](HARDWARE.md).
+Required: Run1 PC YOLO and Run2 C2C/Wi-Fi/UI. Benchmark/robustness are engineering
+additions; tracking/overlay are Do New. Hardware and webcam acceptance are pending.
+
+## Environment
+
+Tested: Python **3.11.4 arm64**, macOS native. Dedicated `.venv`; full resolved
+versions in requirements.txt. No TensorFlow, Agno or OpenPilot environment changes.
+From repository root:
+
+```sh
+./projects/project3/setup.sh
+./projects/project3/run.sh check
+./projects/project3/verify.sh
+```
+
+If Python 3.11 is elsewhere, set `P3_PYTHON=/absolute/path/to/python3.11` for setup.
+Dependencies are pinned, not a wheel/hash lock or cross-platform guarantee.
+Model remains the original local `external/aJLL/bodyjim/yolov5n_flat.onnx`:
+SHA256 `bf667e5041e89ffaf1faa17c1ecbcf2d87729a514486a46c1996682342386031`.
+Missing model produces an error; no hidden downloads. CoreML is optional and
+requires the provider to be listed by `check`. CPU default uses one intra-op thread.
+`AzureExecutionProvider` is enumerated but not evaluated as a local accelerator.
+
+## Inputs and reference
+
+The original `preview.png` is absent. A public Ultralytics sample is used for
+image/person smoke testing, not as labeled accuracy data. Download into ignored
+artifacts, from this component directory:
+
+```sh
+mkdir -p artifacts/reference artifacts/inputs
+curl -L --fail 'https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/assets/bus.jpg' -o artifacts/bus.jpg
+curl -L --fail 'https://drive.usercontent.google.com/download?id=1Sf4PztfOjutOdgJz7CqQow5UUZlW9xl8&export=download&confirm=t' -o artifacts/reference/uiview.py
+```
+
+Only parse the downloaded reference for audit. No original device script is
+executed against a device or host OpenPilot. If a download is HTML/auth/error,
+stop and report it; do not import it. Hash/byte count in source-audit.json verifies
+the inspected version. Future upstream changes require renewed comparison.
+
+For this run the existing dataB6 USA video was read from a volume using an
+already-installed Alpine image; no P1/P2 services were started or rebuilt:
+
+```sh
+docker run --pull never --rm --read-only --network none \
+  --mount type=volume,src=ai-self-driving-car_replay-data,dst=/data,readonly \
+  --entrypoint /bin/cat alpine:latest \
+  /data/dataB6/UHD--2018-08-02--08-34-47--37/video.hevc > artifacts/inputs/usa.hevc
+```
+
+Use your existing local video if this volume/image is unavailable. Do not fetch
+or replace existing OpenPilot images to run this command. Image, video, reference
+and output media stay ignored; small JSON/test evidence is retained separately.
+
+## Run1 (commands from repository root)
+
+Each output directory must be new or empty; existing evidence is never overwritten.
+
+```sh
+./projects/project3/run.sh run artifacts/bus.jpg --output artifacts/my-image
+./projects/project3/run.sh run artifacts/inputs/usa.hevc --max-frames 2000 --output artifacts/my-video
+./projects/project3/run.sh run 0 --camera --display --max-frames 300 --output artifacts/my-camera
+```
+
+Paths are relative to `projects/project3/` because run.sh changes to that directory;
+absolute paths also work. Camera is **opt-in**, uses AVFoundation, and requires
+macOS permission and real hardware. It has not been accessed in this work.
+File EOF exits; empty/corrupt inputs produce errors; camera disconnect is an
+error. q exits displayed sessions; resources close on normal and error paths.
+A single session is loaded per run; model input remains 640×416. BGR, direct
+resize, objectness threshold and class-agnostic NMS reproduce professor math.
+Boxes map independently into original image width/height and are clipped.
+`obj=` is objectness, not a calibrated class confidence or objectness×class score.
+
+## Do New: tracking and overlay dashboard
+
+```sh
+./projects/project3/run.sh run artifacts/bus.jpg --track --output artifacts/my-tracking-image
+./projects/project3/run.sh run artifacts/inputs/usa.hevc --track --display --max-frames 300 --output artifacts/my-tracking-video
+```
+
+Overlay displays class/objectness, boxes, person track IDs, selected target state,
+inference timing, previous-frame pipeline timing, person count and explicit C2C
+NOT CONNECTED status. Press n for next visible target, q to exit. The first frame
+has no previous-frame timing. Headless PNG/video outputs and mocked GUI event
+cleanup were verified. An actual native-display smoke run processed 1200 frames
+and exited at EOF. UI automation observation timed out; real key interaction
+and camera capture remain NOT TESTED.
+IoU matching tolerates short gaps at similar locations. Lost targets do not
+silently switch to a new person. No re-identification, motor commands or physical
+human following. The status is local, not a live C2C connection monitor. CLI
+reports fatal errors; a reconnecting network dashboard is not implemented.
+
+## Benchmark
+
+```sh
+./projects/project3/run.sh benchmark artifacts/bus.jpg --samples 30 --warmup 5 --output evidence/my-image.json
+./projects/project3/run.sh benchmark artifacts/inputs/usa.hevc --samples 120 --warmup 5 --output evidence/my-video.json
+./projects/project3/run.sh benchmark artifacts/bus.jpg --samples 30 --resolution 640x480 --output evidence/my-small.json
+./projects/project3/run.sh benchmark artifacts/bus.jpg --samples 30 --confidence .5 --output evidence/my-conf50.json
+./projects/project3/run.sh benchmark artifacts/bus.jpg --samples 30 --provider CoreMLExecutionProvider --output evidence/my-coreml.json
+```
+
+Resolution changes the *source* size; fixed model input stays 640×416. Threshold
+changes are tested separately from resolution changes. Five warm-up forwards are
+excluded; video is reopened for identical measured starting frames. Resident image
+reads exclude disk decode. Video E2E includes decode; both include optional source
+resize, preprocess/inference/postprocess and overlay. Excludes model construction,
+source opening, exports, GUI display, tracking and camera capture. Inference FPS
+and file-pipeline FPS are 1000 / mean stage latency, not video playback rate.
+Per-stage mean, median, P95, population std/count, per-frame process RSS, detection
+count and objectness stats are recorded. Load-time repeated statistics and provider
+output comparison: `evaluate.py` (run from this directory, output must not exist).
+CoreML uses fallback CPU partitions; GPU-only speed/utilization is not measured.
+No ground truth: **precision/recall/mAP not evaluated**. Dark/blur/occlusion image
+perturbations are software probes, not real adverse-scene accuracy measurements.
+
+## Run2 verification boundaries
+
+Exact course script is materially different from uiviewJLL: four device processes,
+four cereal services and a persistent Params write. The Wi-Fi workflow is PC SSH
+to **device-side UI**. No YOLO-to-PC/C2C streaming protocol is specified by it.
+`p3/run2.py` preserves process/message APIs through dependency injection and adds
+bounded retries/cleanup. It intentionally has no real-device default bindings.
+API-double tests include normal/invalid data, timeout, disconnect/recreate-publisher,
+partial startup and cleanup. These are not actual network or Capnp/msgq tests.
+No network emulator is added without a confirmed streaming interface. Hardware
+firmware and bindings must be checked before adding a runnable device adapter.
+
+## Evidence and report outline
+
+Small evidence contains source/environment hashes, measured benchmarks, unit/model
+integration logs, API-double results, supplemental probes and preservation checks.
+Generated run.json/PNG/AVI remain in ignored artifacts. See COMMANDS.md and STATUS.md.
+Tests distinguish executed PASS from explicit fixture SKIP; missing private assets
+are not silently treated as passes. `verify.sh` exits on test failure; unittest
+SKIPs remain visible in the test summary. No physical test is represented as a skip
+that counts toward a hardware PASS.
+
+Report narrative: requirements → original source limits → isolated architecture →
+Run1 numerical/file verification → measured provider/scenario results → Run2 device
+architecture/API preparation → tracking/robustness extensions → hardware/accuracy
+limits → next experiments. No report deck or PDF is generated in this iteration.

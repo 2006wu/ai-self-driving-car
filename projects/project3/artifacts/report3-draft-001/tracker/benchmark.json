@@ -1,0 +1,3323 @@
+{
+  "annotation_kind": "synthetic_ground_truth",
+  "parameters": {
+    "box_height": 80,
+    "box_width": 40,
+    "crossing_speed": 8,
+    "crossing_start": 284,
+    "dropout_frames": [
+      8,
+      17
+    ],
+    "evaluation_iou": 0.5,
+    "fast_speed": 22,
+    "frames": 30,
+    "jitter_std": 2.0,
+    "occlusion_frames": [
+      10,
+      11,
+      12
+    ],
+    "tracker": {
+      "max_missed": 5,
+      "threshold": 0.3
+    },
+    "warmup_frames": 5
+  },
+  "scenarios": {
+    "crossing": {
+      "methods": {
+        "greedy_iou": {
+          "IDF1": 0.5666666666666667,
+          "IDFN": 26,
+          "IDFP": 26,
+          "IDTP": 34,
+          "ID_precision": 0.5666666666666667,
+          "ID_recall": 0.5666666666666667,
+          "ID_switches": 2,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 60,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 60,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            }
+          ],
+          "predicted_detections": 60,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            },
+            "2": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "hungarian": {
+          "IDF1": 0.5666666666666667,
+          "IDFN": 26,
+          "IDFP": 26,
+          "IDTP": 34,
+          "ID_precision": 0.5666666666666667,
+          "ID_recall": 0.5666666666666667,
+          "ID_switches": 2,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 60,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 60,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1,
+                "2": 2
+              }
+            }
+          ],
+          "predicted_detections": 60,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            },
+            "2": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "kalman_iou": {
+          "IDF1": 1.0,
+          "IDFN": 0,
+          "IDFP": 0,
+          "IDTP": 60,
+          "ID_precision": 1.0,
+          "ID_recall": 1.0,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 60,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 60,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 2,
+                "2": 1
+              }
+            }
+          ],
+          "predicted_detections": 60,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            },
+            "2": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        }
+      },
+      "seed": 2026
+    },
+    "dropout": {
+      "methods": {
+        "greedy_iou": {
+          "IDF1": 0.9655172413793104,
+          "IDFN": 2,
+          "IDFP": 0,
+          "IDTP": 28,
+          "ID_precision": 1.0,
+          "ID_recall": 0.9333333333333333,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 28,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {}
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {}
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 28,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 2,
+            "rate": 1.0,
+            "same_initial_id_recoveries": 2
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.4,
+              "matched_visible_fraction": 0.9333333333333333
+            }
+          },
+          "track_fragmentations": 2
+        },
+        "hungarian": {
+          "IDF1": 0.9655172413793104,
+          "IDFN": 2,
+          "IDFP": 0,
+          "IDTP": 28,
+          "ID_precision": 1.0,
+          "ID_recall": 0.9333333333333333,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 28,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {}
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {}
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 28,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 2,
+            "rate": 1.0,
+            "same_initial_id_recoveries": 2
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.4,
+              "matched_visible_fraction": 0.9333333333333333
+            }
+          },
+          "track_fragmentations": 2
+        },
+        "kalman_iou": {
+          "IDF1": 0.9655172413793104,
+          "IDFN": 2,
+          "IDFP": 0,
+          "IDTP": 28,
+          "ID_precision": 1.0,
+          "ID_recall": 0.9333333333333333,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 28,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {}
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {}
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 28,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 2,
+            "rate": 1.0,
+            "same_initial_id_recoveries": 2
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.4,
+              "matched_visible_fraction": 0.9333333333333333
+            }
+          },
+          "track_fragmentations": 2
+        }
+      },
+      "seed": 2030
+    },
+    "fast_lateral": {
+      "methods": {
+        "greedy_iou": {
+          "IDF1": 0.2,
+          "IDFN": 24,
+          "IDFP": 24,
+          "IDTP": 6,
+          "ID_precision": 0.2,
+          "ID_recall": 0.2,
+          "ID_switches": 24,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 3
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 4
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 5
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 6
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 7
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 8
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 9
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 10
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 11
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 12
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 13
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 14
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 15
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 16
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 17
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 18
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 19
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 20
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 21
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 22
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 23
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 24
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 25
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "hungarian": {
+          "IDF1": 0.2,
+          "IDFN": 24,
+          "IDFP": 24,
+          "IDTP": 6,
+          "ID_precision": 0.2,
+          "ID_recall": 0.2,
+          "ID_switches": 24,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 3
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 4
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 5
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 6
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 7
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 8
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 9
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 10
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 11
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 12
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 13
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 14
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 15
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 16
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 17
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 18
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 19
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 20
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 21
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 22
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 23
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 24
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 25
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "kalman_iou": {
+          "IDF1": 1.0,
+          "IDFN": 0,
+          "IDFP": 0,
+          "IDTP": 30,
+          "ID_precision": 1.0,
+          "ID_recall": 1.0,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        }
+      },
+      "seed": 2027
+    },
+    "jitter": {
+      "methods": {
+        "greedy_iou": {
+          "IDF1": 1.0,
+          "IDFN": 0,
+          "IDFP": 0,
+          "IDTP": 30,
+          "ID_precision": 1.0,
+          "ID_recall": 1.0,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "hungarian": {
+          "IDF1": 1.0,
+          "IDFN": 0,
+          "IDFP": 0,
+          "IDTP": 30,
+          "ID_precision": 1.0,
+          "ID_recall": 1.0,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        },
+        "kalman_iou": {
+          "IDF1": 1.0,
+          "IDFN": 0,
+          "IDFP": 0,
+          "IDTP": 30,
+          "ID_precision": 1.0,
+          "ID_recall": 1.0,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 30,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 11,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 12,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 30,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 0,
+            "rate": null,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 1.0,
+              "matched_visible_fraction": 1.0
+            }
+          },
+          "track_fragmentations": 0
+        }
+      },
+      "seed": 2029
+    },
+    "short_occlusion": {
+      "methods": {
+        "greedy_iou": {
+          "IDF1": 0.5964912280701754,
+          "IDFN": 13,
+          "IDFP": 10,
+          "IDTP": 17,
+          "ID_precision": 0.6296296296296297,
+          "ID_recall": 0.5666666666666667,
+          "ID_switches": 1,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 27,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {}
+            },
+            {
+              "frame": 11,
+              "matches": {}
+            },
+            {
+              "frame": 12,
+              "matches": {}
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 2
+              }
+            }
+          ],
+          "predicted_detections": 27,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 1,
+            "rate": 0.0,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.5666666666666667,
+              "matched_visible_fraction": 0.9
+            }
+          },
+          "track_fragmentations": 1
+        },
+        "hungarian": {
+          "IDF1": 0.5964912280701754,
+          "IDFN": 13,
+          "IDFP": 10,
+          "IDTP": 17,
+          "ID_precision": 0.6296296296296297,
+          "ID_recall": 0.5666666666666667,
+          "ID_switches": 1,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 27,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {}
+            },
+            {
+              "frame": 11,
+              "matches": {}
+            },
+            {
+              "frame": 12,
+              "matches": {}
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 2
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 2
+              }
+            }
+          ],
+          "predicted_detections": 27,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 1,
+            "rate": 0.0,
+            "same_initial_id_recoveries": 0
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.5666666666666667,
+              "matched_visible_fraction": 0.9
+            }
+          },
+          "track_fragmentations": 1
+        },
+        "kalman_iou": {
+          "IDF1": 0.9473684210526315,
+          "IDFN": 3,
+          "IDFP": 0,
+          "IDTP": 27,
+          "ID_precision": 1.0,
+          "ID_recall": 0.9,
+          "ID_switches": 0,
+          "annotation_kind": "synthetic_ground_truth",
+          "detection_matches": 27,
+          "fragmentation_definition": "matched -> unmatched while GT present -> matched; absent GT alone is not an FN/fragment",
+          "ground_truth_detections": 30,
+          "iou_threshold": 0.5,
+          "limitations": "No MOT ignore regions/classes/visibility preprocessing; target ID recovery is not person recognition or permission to resume follow.",
+          "matching": "global identity assignment counts all IoU-qualified pairs; local frame assignment maximizes match count then IoU",
+          "per_frame": [
+            {
+              "frame": 0,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 1,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 2,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 3,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 4,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 5,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 6,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 7,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 8,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 9,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 10,
+              "matches": {}
+            },
+            {
+              "frame": 11,
+              "matches": {}
+            },
+            {
+              "frame": 12,
+              "matches": {}
+            },
+            {
+              "frame": 13,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 14,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 15,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 16,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 17,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 18,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 19,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 20,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 21,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 22,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 23,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 24,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 25,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 26,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 27,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 28,
+              "matches": {
+                "1": 1
+              }
+            },
+            {
+              "frame": 29,
+              "matches": {
+                "1": 1
+              }
+            }
+          ],
+          "predicted_detections": 27,
+          "scope": "synthetic evaluator logic only",
+          "switch_definition": "new prediction ID versus last matched ID for the same annotated GT, including across gaps",
+          "target_recovery": {
+            "eligible_completed_gaps": 1,
+            "rate": 1.0,
+            "same_initial_id_recoveries": 1
+          },
+          "track_continuity": {
+            "1": {
+              "longest_consecutive_match_fraction": 0.5666666666666667,
+              "matched_visible_fraction": 0.9
+            }
+          },
+          "track_fragmentations": 1
+        }
+      },
+      "seed": 2028
+    }
+  },
+  "scope": "Synthetic boxes only; no real identity or physical safety evidence.",
+  "seed": 2026
+}

@@ -1,0 +1,27 @@
+{
+  "status": "INTERRUPTED",
+  "termination": "user_interrupt",
+  "error": "",
+  "cleanup_errors": [],
+  "frames": 156,
+  "camera": false,
+  "display": false,
+  "record": false,
+  "screenshots": 0,
+  "wall_seconds": 7.192104253001162,
+  "cpu_percent_one_core": 102.9090148813059,
+  "application_skipped_frames": 0,
+  "sensor_dropped_frames": null,
+  "stream_dropped_frames": 0,
+  "run2_logging": {
+    "version": 1,
+    "clock": "session_elapsed_monotonic"
+  },
+  "operator_stop_time_seconds": 7.191921753001225,
+  "stop_recorded_time_seconds": 7.19205925300048,
+  "frame_drop_scope": "No application frame skipping; camera sensor drops unavailable.",
+  "simulation_only": true,
+  "physical_control": false,
+  "timing_scope": "e2e excludes export IO; loop includes image/video export; wall also includes source opening/journal",
+  "deadline_scope": "checked between frames; does not interrupt blocked native capture"
+}
