@@ -1,0 +1,5 @@
+{"ok": true, "service": "openpilot-compute", "request": {"op": "health", "client": "display"}, "repo": "/opt/openpilot", "data_dir": "/data"}
+30
+39
+40
+Display processes and local ports: PASS

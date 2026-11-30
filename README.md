@@ -1,6 +1,7 @@
 # ai-self-driving-car
 
-所有執行環境統一放在 Docker；macOS 只需 Docker Desktop，不需安裝 Python、TensorFlow、ONNX 或本機 `.venv`。
+所有執行環境統一放在 Docker；Ubuntu 使用 Docker Engine + Compose，macOS 使用 Docker Desktop，不需安裝主機 Python、TensorFlow、ONNX 或本機 `.venv`。
+Ubuntu 首次設定、相機與搬移資料見 [Ubuntu 使用方式](docs/UBUNTU.md)。
 Project 1 使用 compute/display，Project 2 使用 modelb6/agent，Project 3 使用 project3。
 
 ```bash
@@ -14,7 +15,7 @@ Project 1 使用 compute/display，Project 2 使用 modelb6/agent，Project 3 �
 完整指令、資料位置和 Linux 限制見 [Docker 使用方式](docs/DOCKER.md)。
 Project 2/3 為按需啟動的容器，命令完成即退出；不需要常駐空閒 Python 服務。
 
-macOS Apple Silicon 上的 openpilot v0.9.1 Docker 編譯與顯示環境。兩個服務均為 linux/amd64 Ubuntu 20.04，由 Docker Desktop 模擬執行。
+macOS Apple Silicon 與 Ubuntu x86_64 上的 openpilot v0.9.1 Docker 編譯與顯示環境。compute／display 均為 linux/amd64 Ubuntu 20.04；Ubuntu x86_64 原生執行，Apple Silicon 由 Docker Desktop 模擬。
 
 - compute：Python 3.8、Poetry 1.3.2、SCons 4.4.0、原始碼編譯與 replay。
 - display：Xvfb 1920×1080、Openbox、啟動器、VNC/noVNC。

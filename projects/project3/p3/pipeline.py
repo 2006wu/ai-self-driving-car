@@ -1,5 +1,6 @@
 """Bounded file/camera input and overlay dashboard. No device-control output."""
 import time
+import sys
 import json
 import math
 import psutil
@@ -38,7 +39,8 @@ class Frames:
             index = int(self.source)
             if index < 0:
                 raise ValueError('camera index must be >= 0')
-            self.cap = cv2.VideoCapture(index, cv2.CAP_AVFOUNDATION)
+            backend = cv2.CAP_AVFOUNDATION if sys.platform == 'darwin' else cv2.CAP_ANY
+            self.cap = cv2.VideoCapture(index, backend)
         else:
             path = Path(self.source)
             if not path.is_file():
@@ -53,7 +55,7 @@ class Frames:
                 raise ValueError(f'unsupported input format: {path.suffix}')
         if self.cap is not None:
             if not self.cap.isOpened():
-                raise RuntimeError('input could not open; for camera check hardware/macOS permission')
+                raise RuntimeError('input could not open; for camera check device mapping and OS permissions')
             self.fps = float(self.cap.get(cv2.CAP_PROP_FPS))
             if not self.camera:
                 count = float(self.cap.get(cv2.CAP_PROP_FRAME_COUNT))

@@ -25,7 +25,7 @@ def environment():
     return {'python': platform.python_version(), 'machine': platform.machine(),
             'platform': platform.platform(), 'providers': ort.get_available_providers(),
             'packages': {name: version(name) for name in ['numpy','onnx','onnxruntime','opencv-python','psutil']},
-            'camera': 'NOT TESTED: opt-in AVFoundation on macOS',
+            'camera': 'NOT TESTED: opt-in camera; AVFoundation on macOS, native backend on Linux',
             'timing_clock': 'time.perf_counter monotonic seconds',
             'source_sha256': {str(p.relative_to(Path(__file__).parents[1])): sha256(p)
                               for p in Path(__file__).parent.glob('*.py')}}

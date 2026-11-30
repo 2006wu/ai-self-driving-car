@@ -1,5 +1,7 @@
 # Project 3 — perception, offline control and Run2 preparation
 
+Ubuntu setup and opt-in V4L2 camera mapping: [Ubuntu guide](../../docs/UBUNTU.md).
+
 ## Overview and status
 
 Run1 image/video YOLO, tracking/overlay and file benchmarks are implemented.

@@ -78,6 +78,16 @@ class InputTests(unittest.TestCase):
             with Frames(p) as frames:
                 self.assertEqual(len(list(frames)),3)
             self.assertFalse(frames.cap.isOpened())
+    def test_camera_backend_by_platform(self):
+        for platform, backend in [('darwin', cv2.CAP_AVFOUNDATION), ('linux', cv2.CAP_ANY)]:
+            with self.subTest(platform=platform), patch('p3.pipeline.sys.platform', platform), \
+                    patch('p3.pipeline.cv2.VideoCapture') as factory:
+                factory.return_value.isOpened.return_value = True
+                factory.return_value.get.return_value = 30
+                with Frames('0', camera=True):
+                    factory.assert_called_once_with(0, backend)
+                factory.return_value.release.assert_called_once()
+
     def test_camera_failure_cleanup(self):
         with patch('p3.pipeline.cv2.VideoCapture') as factory:
             cap=factory.return_value;cap.isOpened.return_value=False

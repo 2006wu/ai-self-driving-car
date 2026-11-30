@@ -1,0 +1,38 @@
+[
+  {
+    "log": "tests.txt",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "figures.txt",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.report3_figures",
+      "--output",
+      "artifacts/report3-validation-20261130-01/figures"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "model-check.txt",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "check",
+      "--output",
+      "artifacts/report3-validation-20261130-01/environment-model.json"
+    ],
+    "exit_code": 2
+  }
+]

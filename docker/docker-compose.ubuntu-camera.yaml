@@ -1,0 +1,6 @@
+# Opt in only on Ubuntu/Linux with a V4L2 camera. Host videoN maps to camera 0.
+# Merge after docker-compose.yaml; no privileged mode or host X11 access needed.
+services:
+  project3:
+    devices:
+      - "${P3_CAMERA_DEVICE:-/dev/video0}:/dev/video0"

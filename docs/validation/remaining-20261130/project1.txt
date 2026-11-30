@@ -1,0 +1,5 @@
+NAME                          IMAGE                         COMMAND                  SERVICE   CREATED             STATUS                       PORTS
+ai-self-driving-car-compute   ai-self-driving-car-compute   "/usr/local/bin/comp…"   compute   About an hour ago   Up About an hour (healthy)   
+ai-self-driving-car-display   ai-self-driving-car-display   "/usr/local/bin/disp…"   display   About an hour ago   Up About an hour (healthy)   127.0.0.1:6080->6080/tcp, 127.0.0.1:5910->5900/tcp
+Python 3.8.10
+find: ‘/data/dataB6’: No such file or directory

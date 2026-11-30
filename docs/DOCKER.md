@@ -4,7 +4,7 @@
 流程已執行，詳見 [測試紀錄](../projects/project3/evidence/docker-20261021/RESULTS.md)。
 
 所有 Python、套件安裝、測試、推論及訓練都在容器內執行。macOS 只需
-Docker Desktop 和專案原始碼。舊 `.venv` 不再被目前入口使用，保留原檔。
+Docker Desktop 和專案原始碼。Ubuntu 使用 Docker Engine + Compose，見 [Ubuntu 使用方式](UBUNTU.md)。舊 `.venv` 不再被目前入口使用，保留原檔。
 
 | 範圍 | Compose service | 環境 |
 | --- | --- | --- |
@@ -71,8 +71,8 @@ Linux 容器使用 CPUExecutionProvider，macOS CoreML 不適用；原生 macOS 
 桌面連線為 [noVNC](http://localhost:6080/vnc.html)，密碼與 Project 1 相同。
 `p3-display` 使用專案固定的 `ai-self-driving-car_op-runtime` volume。
 
-macOS AVFoundation 相機無法直接映射為 Linux 裝置，現有相機入口未在 Docker
-驗證；請先使用影像／影片。Run2 實體裝置與 C2C 驗收仍需硬體流程。
+macOS AVFoundation 相機無法直接映射為 Linux 裝置；Ubuntu 可透過
+[相機 override](UBUNTU.md#ubuntu-相機) 明確映射 V4L2 裝置。實體相機仍需現場驗收。Run2 實體裝置與 C2C 驗收仍需硬體流程。
 
 ## Project 2 Agent
 
