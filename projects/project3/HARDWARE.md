@@ -1,14 +1,16 @@
-# Run2 hardware verification guide — Level C pending
+# Run2 hardware verification guide
 
-User scope update: no available/confirmed physical C2C at present. Complete
-independent software work first; defer physical Wi-Fi/SSH/UI verification until
-a device is available. API-double PASS remains separate from hardware acceptance.
+In December 2026 an isolated, externally powered Comma confirmed Wi-Fi/SSH,
+native UI, live camera and model-path output. The vehicle and actuator
+connections were physically disconnected. The on-road overlay and vehicle
+response remain unverified. See the [bench evidence index](artifacts/README.md).
 
 The exact course-linked `uiview.py` was retrieved and parsed on 2026-10-14.
 It runs **on C2C**, starts camerad/ui/modeld/calibrationd, writes CarParams and
 publishes local cereal messages. The PC connects by SSH over Wi-Fi. It is not
 a YOLO-result viewer or PC video streaming server. The source's example IP/key
-is not the user's configuration. No device has been contacted or modified.
+is not the user's configuration. The December bench used the device's native
+sunnypilot environment.
 
 ## Software available; hardware work remaining
 
@@ -31,8 +33,7 @@ not physical braking. These results do not complete Level C acceptance.
 - [ ] Human-label/review a real multi-person CVAT video and evaluate all trackers.
 - [ ] Manually verify `q/c/n/r/s` with `--display`, plus full camera/disconnect checks.
 - [ ] Supply reviewed `target_identity` for Run2 continuity; tracker IDs alone are insufficient.
-- [ ] Run the online Gemini check with an API key when available.
-- [ ] Complete Report 3 write-up/slides by **2026-12-25**.
+- [x] Preserve the isolated Comma evidence and [approved Report3](../../reports/README.md).
 
 ## Before touching hardware
 

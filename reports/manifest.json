@@ -1,5 +1,6 @@
 {
   "packaged_date": "2026-10-16",
+  "closeout_date": "2026-12-05",
   "files": [
     {
       "path": "reports/2609巫承志Report1.pdf",
@@ -28,9 +29,26 @@
       "bytes": 1782054,
       "sha256": "914b7717f43ce18433e326e129aa9eaae784f62be785274b91f8b01110cd6d82",
       "source_version": "user-approved latest Desktop v9"
+    },
+    {
+      "path": "reports/2609巫承志Report3.pdf",
+      "page_or_slide_count": 23,
+      "bytes": 868304,
+      "sha256": "48e4a37bd5fd153e928e3a9d252b649a3a5133f94ebe0dd758992a26a122e906",
+      "source_version": "Export checked against the approved Run1–Run2 deck",
+      "local_only": true
+    },
+    {
+      "path": "reports/2609巫承志Report3.pptx",
+      "page_or_slide_count": 23,
+      "bytes": 2311660,
+      "sha256": "3f758fcf72e781226178302b4cc63704f96684124ce5d8d0ce2eafa07c7e9d6b",
+      "source_version": "User-approved Run1–Run2 camera reshoot and layout revision",
+      "local_only": true
     }
   ],
   "project2_evidence_directory": "reports/evidence/project2",
   "local_history_archive": "reports/.archive/20261016-merged-reports",
-  "note": "Latest PDFs/PPTXs renamed/copied byte-identically; old files moved intact to ignored local archive. No commit/push."
+  "local_closeout_manifest": "reports/.archive/20261205-project-closeout/archive-manifest.json",
+  "note": "Report1 and Report2 retain the 2026-10-16 packaging fingerprints. Report3 and its closeout archive are retained in the local workspace."
 }

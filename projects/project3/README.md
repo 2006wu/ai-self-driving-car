@@ -1,4 +1,4 @@
-# Project 3 — perception, offline control and Run2 preparation
+# Project 3 — perception, offline control and Run2 bench verification
 
 Ubuntu setup and opt-in V4L2 camera mapping: [Ubuntu guide](../../docs/UBUNTU.md).
 
@@ -13,18 +13,18 @@ and measured acceptance tooling, and Report 3 figure generation.
 All follow/control output is **simulation_only**; physical control is disabled
 and real transport is refused.
 
-Current suite: **293 tests, OK (skipped=0)** (Mac Docker, `./scripts/dev.sh test-p3`, `develop` 31f5527). The user-reported Mac
+Recorded suites: **293 tests, zero skipped** (Mac Docker, `develop` 31f5527)
+and **294 tests, zero skipped** (Ubuntu Docker, `develop` 95d3cdd). The Mac
 `develop` **131faef** full health check passed **472 tests across projects**,
 including **283 Project 3 tests at that revision**. These are different snapshots.
 Historical [2026-10-16 validation](evidence/validation-20261016/REPORT.md) and
 [Docker validation](evidence/docker-20261021/RESULTS.md) retain their original counts.
 
-Remaining user/hardware work: Run2 real-car session and acceptance; human CVAT
-annotation/evaluation of a real multi-person video; manual `q/c/n/r/s` keyboard
-checks with `--display`; an online Gemini call with an API key; Report 3 write-up
-and slides due **2026-12-25**. Run2 tracker continuity needs reviewed human
-`target_identity` annotations. Physical C2C/comma body control is unimplemented
-by design and needs a separate safety review.
+The approved [Report3](../../reports/README.md) records Run1 image and
+recorded-road inference, and Run2 live camera, native UI and model-path output
+on an isolated Comma. The on-road overlay and vehicle response remain unverified,
+as do human-reviewed tracker accuracy and manual `q/c/n/r/s` key checks. Tracker
+continuity requires reviewed human `target_identity` annotations.
 
 See [requirements/source audit](../../docs/PROJECT3.md),
 [current evidence status](evidence/STATUS.md), [hardware checklist](HARDWARE.md)

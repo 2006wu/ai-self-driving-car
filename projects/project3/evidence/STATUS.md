@@ -1,6 +1,12 @@
-# Project 3 verification status — 2026-10-21
+# Project 3 verification status — 2026-12-05
 
-Current verification: **293 tests, OK (skipped=0)** (Mac Docker, `./scripts/dev.sh test-p3`, `develop` 31f5527).
+Recorded suites: **293 tests, zero skipped** (Mac Docker, `develop` 31f5527)
+and [**294 tests, zero skipped**](../artifacts/report3-smoke-20261201/tests.txt)
+(Ubuntu Docker, `develop` 95d3cdd). [Report3 and its evidence](../../../reports/README.md)
+include the Comma bench, live-camera capture and model-path results.
+
+## Earlier validation
+
 Box venv docs check: **286 tests, OK (skipped=7)**. That check used the user-authorized existing `/workspace/scratch/venv-p3/bin/python`
 from `projects/project3`; Docker is unavailable on this box. No new Docker or
 hardware execution is claimed. Supported reproduction remains `./scripts/dev.sh`.
@@ -29,7 +35,8 @@ Historical [107-test validation](validation-20261016/REPORT.md) and
 | Report 3 figures | Implemented; synthetic/offline verified | `tests/test_report3_figures.py`; CSV/Markdown/PNG, missing evidence stays explicit |
 | Real tracking accuracy | NOT TESTED | Human CVAT annotation/review and real multi-person evaluation pending |
 | Run2 target identity continuity | NOT_MEASURED without annotation | Requires reviewed `target_identity` per selected frame; tracker IDs cannot establish person identity |
-| Physical Run2 real-car/Wi-Fi/SSH/UI | NOT TESTED | [Hardware checklist](../HARDWARE.md); API doubles do not exercise cereal serialization/msgq or a real device |
+| Run2 isolated Comma Wi-Fi/SSH, camera, UI and model | VERIFIED ON BENCH | [Bench measurements](../artifacts/run2-comma-20261204/attempt-04/measurements.json) and [path summary](../artifacts/run2-comma-20261204/attempt-07-path/path-summary.json) |
+| Run2 on-road green overlay and vehicle response | NOT VERIFIED | Externally powered bench isolated from vehicle and actuators. See [hardware checklist](../HARDWARE.md) |
 | Physical C2C/comma body control | NOT IMPLEMENTED by design | Separate safety review required; no real transport |
 
 New pipeline logs automatically supply acquisition/decision frame age, `too_close`,
@@ -39,12 +46,9 @@ was requested. Missing older fields can use the documented measurement sidecar.
 Zero too-close events can pass coverage only; they do not demonstrate a triggered
 stop. Replacement counters are not sensor/network packet loss measurements.
 
-Remaining user/hardware work: real-car Run2 session/acceptance; real CVAT
-annotation/evaluation; manual `q/c/n/r/s` with `--display`; online Gemini call
-(API key required); Report 3 write-up/slides due **2026-12-25**. Physical control
-requires a separate safety review. Synthetic/offline PASS and real-input software
-logs remain separate from physical acceptance.
+Open validation areas include the on-road overlay and vehicle response,
+human-reviewed CVAT tracking accuracy and manual `q/c/n/r/s` with `--display`.
+Control outputs in the project remain simulation-only.
 
 See the [ordered guide](../README.md), [verified commands](COMMANDS.md) and
-[requirements audit](../../../docs/PROJECT3.md). No Python behavior changes,
-commit/push, device access or historical evidence rewrites accompany this sync.
+[requirements audit](../../../docs/PROJECT3.md).

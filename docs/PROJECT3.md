@@ -6,7 +6,15 @@ Historical audit baseline (2026-10-14, Asia/Taipei). Repository root:
 These identifiers describe the original audit, not the current checkout.
 Professor source and P1/P2 environments remain references.
 
-## Current software status (2026-10-21)
+## Closeout (2026-12-05)
+
+Run1 image and recorded-road inference passed in Ubuntu Docker. Run2 verified
+Wi-Fi/SSH access, live camera, native sunnypilot UI, and model path predictions
+on an externally powered Comma isolated from vehicle and actuators. The road
+overlay and vehicle response remain unverified. The approved Report3 and evidence
+are indexed in the [delivery register](../reports/README.md).
+
+## Software status snapshot (2026-10-21)
 
 Run1 image/video, tracking/overlay and benchmarks are implemented. Completed
 software/offline extensions: `kalman_iou` plus synthetic tracker benchmark;
@@ -25,11 +33,10 @@ including **283 Project 3 tests at that time**, and stream software STOP about
 Docker via `./scripts/dev.sh` is the supported runtime; this documentation check
 used the user-authorized existing Linux venv because Docker is unavailable.
 
-Remaining user/hardware-only work: Run2 real-car session and acceptance; real
+At the October snapshot, the remaining work included a Run2 real-car session; real
 multi-person CVAT annotation/evaluation; manual `q/c/n/r/s` with `--display`;
-online Gemini call (API key); Report 3 write-up/slides due **2026-12-25**.
-Run2 continuity needs reviewed `target_identity` annotation. Physical C2C/comma
-body control is unimplemented by design and needs a separate safety review.
+and the Report 3 deliverables. Run2 continuity needs reviewed `target_identity`
+annotation. The control implementation is simulation-only.
 See [current status](../projects/project3/evidence/STATUS.md) and the
 [ordered command guide](../projects/project3/README.md).
 
@@ -191,11 +198,11 @@ See [acceptance/evidence status](../projects/project3/evidence/STATUS.md),
 preview.png is absent, so student sample-image execution plus pure-function
 numeric parity does not claim running the unchanged professor interactive GUI.
 
-## User hardware scope update
+## Original hardware scope
 
-The user confirmed no available/confirmed physical C2C for this phase and asked
-to finish software first. Continue independent software work; defer device
-Wi-Fi/SSH/UI verification. API-double success does not complete Run2 Level C.
+During the October investigation the user asked to finish software first, before
+a device was available. The later isolated Comma bench result is recorded in
+the [closeout](#closeout-2026-12-05).
 
 
 ## Evidence snapshots and Run2 measurements
