@@ -1,0 +1,1 @@
+{"inference_fps": 30.591166994000396, "file_pipeline_fps": 28.0470414593534, "requested_samples": 8}

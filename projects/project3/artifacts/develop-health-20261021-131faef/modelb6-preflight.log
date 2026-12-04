@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "tensorflow_version": "2.13.1",
+  "config": {
+    "train_sequences": [
+      "UHD--2018-08-02--08-34-47--33",
+      "UHD--2018-08-02--08-34-47--37"
+    ],
+    "validation_sequences": [
+      "UHD--2018-08-02--08-34-47--32"
+    ],
+    "batch_size": 2,
+    "steps_per_epoch": 20,
+    "validation_steps": 10,
+    "epochs": 60,
+    "target_width": 2383
+  },
+  "records": [
+    {
+      "split": "train",
+      "sequence": "UHD--2018-08-02--08-34-47--33",
+      "frames": 1199,
+      "teacher_rows": 1198,
+      "examples": 1196,
+      "batches": 598
+    },
+    {
+      "split": "train",
+      "sequence": "UHD--2018-08-02--08-34-47--37",
+      "frames": 1200,
+      "teacher_rows": 1199,
+      "examples": 1196,
+      "batches": 598
+    },
+    {
+      "split": "validation",
+      "sequence": "UHD--2018-08-02--08-34-47--32",
+      "frames": 1200,
+      "teacher_rows": 1199,
+      "examples": 1196,
+      "batches": 598
+    }
+  ],
+  "teacher_output_width": 2383,
+  "label_raw_bytes": 34277072,
+  "docker_free_bytes": {
+    "/derived": 986584993792,
+    "/output": 986584993792
+  },
+  "required_free_bytes": 1108018896,
+  "ports_available": [
+    5557,
+    5558
+  ],
+  "stale_processes": 0
+}

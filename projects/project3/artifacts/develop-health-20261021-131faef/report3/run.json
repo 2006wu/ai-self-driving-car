@@ -1,0 +1,275 @@
+{
+  "artifacts": [
+    {
+      "kind": "table",
+      "path": "bc/closed_loop.csv",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "bc/closed_loop.md",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/heldout_centering_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/heldout_distance_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/heldout_overshoot.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/heldout_safety_stops.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/heldout_settling_time_s.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "json",
+      "path": "bc/mlp_closed_loop.json",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/nominal_centering_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/nominal_distance_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/nominal_overshoot.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/nominal_safety_stops.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "bc/nominal_settling_time_s.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "json",
+      "path": "bc/ridge_closed_loop.json",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.control_dataset build-sim --output <temp-dir> --controllers pid --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --episodes-per-scenario 8 --seed 0 --steps 200 ; python -m p3.research.bc_baseline train --dataset <temp-dir> --model ridge --output <temp-dir>/ridge.json --seed 0 --teacher pid; python -m p3.research.bc_baseline train --dataset <temp-dir> --model mlp --output <temp-dir>/mlp.json --seed 0 --teacher pid; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/ridge.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>; python -m p3.research.bc_baseline eval-closed-loop --model-file <temp-dir>/mlp.json --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "evidence/hardware_statements.csv",
+      "provenance": "existing_evidence",
+      "source_command": "read-only scan of projects/project3/evidence; no measurement command"
+    },
+    {
+      "kind": "table",
+      "path": "evidence/hardware_statements.md",
+      "provenance": "existing_evidence",
+      "source_command": "read-only scan of projects/project3/evidence; no measurement command"
+    },
+    {
+      "kind": "table",
+      "path": "evidence/stream_stop_latency.md",
+      "provenance": "existing_evidence",
+      "source_command": "read-only scan of projects/project3/evidence; no measurement command"
+    },
+    {
+      "kind": "table",
+      "path": "evidence/test_counts.csv",
+      "provenance": "existing_evidence",
+      "source_command": "read-only scan of projects/project3/evidence; no measurement command"
+    },
+    {
+      "kind": "table",
+      "path": "evidence/test_counts.md",
+      "provenance": "existing_evidence",
+      "source_command": "read-only scan of projects/project3/evidence; no measurement command"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/centering_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "json",
+      "path": "pid/compare.json",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/distance_rms.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "pid/metrics.csv",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "pid/metrics.md",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/overshoot.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/safety_stops.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/settling_time_s.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/lateral_step.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/occlusion.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/stop_go.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/straight_walk.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/too_close.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "figure",
+      "path": "pid/trajectories/turn.png",
+      "provenance": "synthetic_simulation",
+      "source_command": "python -m p3.research.pid_sim --controller both --scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --steps 200 --seed 0 --output <new-file> ; robot path integrated with the same unicycle update as p3.research.closed_loop.run_scenario; person path from person_position"
+    },
+    {
+      "kind": "json",
+      "path": "run.json",
+      "provenance": "draft_index",
+      "source_command": "python -m p3.research.report3_figures --output <new-dir> --tracker-seed 2026 --pid-steps 200 --pid-seed 0 --pid-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --bc-episodes 8 --bc-dataset-steps 200 --bc-dataset-seed 0 --bc-seed 0 --bc-eval-steps 200 --bc-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close"
+    },
+    {
+      "kind": "summary",
+      "path": "summary.md",
+      "provenance": "draft_index",
+      "source_command": "python -m p3.research.report3_figures --output <new-dir> --tracker-seed 2026 --pid-steps 200 --pid-seed 0 --pid-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --bc-episodes 8 --bc-dataset-steps 200 --bc-dataset-seed 0 --bc-seed 0 --bc-eval-steps 200 --bc-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close"
+    },
+    {
+      "kind": "json",
+      "path": "tracker/benchmark.json",
+      "provenance": "synthetic_ground_truth",
+      "source_command": "python -m p3.research.tracker_benchmark --seed 2026 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "tracker/comparison.csv",
+      "provenance": "synthetic_ground_truth",
+      "source_command": "python -m p3.research.tracker_benchmark --seed 2026 --output <new-file>"
+    },
+    {
+      "kind": "table",
+      "path": "tracker/comparison.md",
+      "provenance": "synthetic_ground_truth",
+      "source_command": "python -m p3.research.tracker_benchmark --seed 2026 --output <new-file>"
+    },
+    {
+      "kind": "figure",
+      "path": "tracker/id_switches.png",
+      "provenance": "synthetic_ground_truth",
+      "source_command": "python -m p3.research.tracker_benchmark --seed 2026 --output <new-file>"
+    }
+  ],
+  "bc_training_manifest_sha256": "5c37f6db0d30791f7425a89bd3c4cb70fa5c0c99c5fdaddf78acc007f523b254",
+  "evidence_directory": "projects/project3/evidence",
+  "evidence_directory_present": true,
+  "parameters": {
+    "bc_dataset_seed": 0,
+    "bc_dataset_steps": 200,
+    "bc_episodes": 8,
+    "bc_eval_steps": 200,
+    "bc_perturb": false,
+    "bc_scenarios": [
+      "straight_walk",
+      "turn",
+      "stop_go",
+      "lateral_step",
+      "occlusion",
+      "too_close"
+    ],
+    "bc_seed": 0,
+    "bc_teacher": "pid",
+    "evidence_dir": "projects/project3/evidence",
+    "pid_scenarios": [
+      "straight_walk",
+      "turn",
+      "stop_go",
+      "lateral_step",
+      "occlusion",
+      "too_close"
+    ],
+    "pid_seed": 0,
+    "pid_steps": 200,
+    "tracker_seed": 2026
+  },
+  "real_hardware": "NOT TESTED",
+  "reproduction": "python -m p3.research.report3_figures --output <new-dir> --tracker-seed 2026 --pid-steps 200 --pid-seed 0 --pid-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close --bc-episodes 8 --bc-dataset-steps 200 --bc-dataset-seed 0 --bc-seed 0 --bc-eval-steps 200 --bc-scenarios straight_walk,turn,stop_go,lateral_step,occlusion,too_close",
+  "schema": "p3_report3_figures/1.0",
+  "stream_stop_latency": "NOT AVAILABLE",
+  "test_counts": "present"
+}

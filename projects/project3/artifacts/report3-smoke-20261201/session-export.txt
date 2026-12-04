@@ -1,0 +1,3 @@
+ Container ai-self-driving-car-project3-run-d8e24a0d6b0f Creating 
+ Container ai-self-driving-car-project3-run-d8e24a0d6b0f Created 
+{"test":0,"train":60,"val":0}

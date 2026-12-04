@@ -1,0 +1,120 @@
+[
+  {
+    "name": "model-check",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "check",
+      "--output",
+      "artifacts/report3-validation-20261130-02/model.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "image",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "run",
+      "artifacts/bus.jpg",
+      "--track",
+      "--simulate-follow",
+      "--target-id",
+      "1",
+      "--output",
+      "artifacts/report3-validation-20261130-02/image"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "video",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "run",
+      "artifacts/inputs/usa.hevc",
+      "--track",
+      "--simulate-follow",
+      "--target-id",
+      "1",
+      "--max-frames",
+      "120",
+      "--output",
+      "artifacts/report3-validation-20261130-02/video"
+    ],
+    "exit_code": 2
+  },
+  {
+    "name": "video-tracking",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "run",
+      "artifacts/inputs/usa.hevc",
+      "--track",
+      "--simulate-follow",
+      "--max-frames",
+      "120",
+      "--output",
+      "artifacts/report3-validation-20261130-02/video-tracking"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "benchmark",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.cli",
+      "benchmark",
+      "artifacts/bus.jpg",
+      "--track",
+      "--samples",
+      "30",
+      "--warmup",
+      "5",
+      "--output",
+      "artifacts/report3-validation-20261130-02/benchmark.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "figures",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.report3_figures",
+      "--output",
+      "artifacts/report3-validation-20261130-02/figures"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "session-export",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.real_session",
+      "to-control-dataset",
+      "artifacts/report3-validation-20261130-02/video-tracking",
+      "--output",
+      "artifacts/report3-validation-20261130-02/video-control-dataset"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "export-validate",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.control_dataset",
+      "validate",
+      "artifacts/report3-validation-20261130-02/video-control-dataset"
+    ],
+    "exit_code": 0
+  }
+]

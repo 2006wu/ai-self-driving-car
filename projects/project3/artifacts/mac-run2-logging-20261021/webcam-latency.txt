@@ -1,0 +1,1 @@
+SIGINT to run-status seconds: 0.043813943862915039

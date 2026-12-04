@@ -1,0 +1,102 @@
+ Container ai-self-driving-car-agent-run-0587a240cfe3 Creating 
+ Container ai-self-driving-car-agent-run-0587a240cfe3 Created 
+{
+  "mode": "offline_report",
+  "gemini_executed": false,
+  "report": {
+    "title": "Model B6 Diagnostic Report",
+    "sections": {
+      "get_training_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "get_verification_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "get_sensitivity_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "get_encoder_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "get_gradient_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "get_fresh_gradient_evidence": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      },
+      "compare_domains": {
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Evidence unavailable."
+      }
+    },
+    "claims": {
+      "image_invariance": {
+        "claim": "image_invariance",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "state_dependence": {
+        "claim": "state_dependence",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "training_caused_collapse": {
+        "claim": "training_caused_collapse",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "initializer_sole_cause": {
+        "claim": "initializer_sole_cause",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "driving_quality": {
+        "claim": "driving_quality",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "overfitting": {
+        "claim": "overfitting",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      },
+      "universal_shortcut": {
+        "claim": "universal_shortcut",
+        "classification": "UNKNOWN / NOT EVALUATED",
+        "reason": "Required evidence unavailable.",
+        "sources": [],
+        "limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established."
+      }
+    },
+    "most_supported_diagnosis": {
+      "classification": "UNKNOWN / NOT EVALUATED",
+      "reason": "Evidence unavailable."
+    },
+    "alternative_explanations": "Architecture/default-initialization combination; neither initializer alone nor training-only causation established.",
+    "unsupported_claims": [
+      "initializer_sole_cause",
+      "training_caused_collapse",
+      "universal_shortcut"
+    ],
+    "driving_quality_limitations": "Diagnostic consistency is not driving-quality generalization. No quantitative ground truth, closed-loop safety or driving quality is established.",
+    "next_action": "Review existing technical/qualitative evidence; no new ModelB6 training or P2.11."
+  }
+}

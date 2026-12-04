@@ -1,0 +1,144 @@
+ Container ai-self-driving-car-modelb6-run-2fe6bb43fd68 Creating 
+ Container ai-self-driving-car-modelb6-run-2fe6bb43fd68 Created 
+No broken requirements found.
+fixture_tests (unittest.loader._FailedTest) ... ERROR
+step10_gradient_tests (unittest.loader._FailedTest) ... ERROR
+step5_tests (unittest.loader._FailedTest) ... ERROR
+step6_tests (unittest.loader._FailedTest) ... ERROR
+step7_sensitivity_tests (unittest.loader._FailedTest) ... ERROR
+step8_encoder_tests (unittest.loader._FailedTest) ... ERROR
+step9_gradient_tests (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: fixture_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: fixture_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/fixture_tests.py", line 12, in <module>
+    from corrections import (corrected_datagen, derived_teacher_path,
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step10_gradient_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step10_gradient_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step10_gradient_tests.py", line 6, in <module>
+    import step10_gradient_controls as audit
+  File "/workspace/student/step10_gradient_controls.py", line 11, in <module>
+    import step6
+  File "/workspace/student/step6.py", line 15, in <module>
+    from corrections import TARGET_BOUNDS
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step5_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step5_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step5_tests.py", line 11, in <module>
+    from step5 import ensure_shapes, stream_for_split
+  File "/workspace/student/step5.py", line 21, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step6_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step6_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step6_tests.py", line 8, in <module>
+    import step6
+  File "/workspace/student/step6.py", line 15, in <module>
+    from corrections import TARGET_BOUNDS
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step7_sensitivity_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step7_sensitivity_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step7_sensitivity_tests.py", line 8, in <module>
+    import step6
+  File "/workspace/student/step6.py", line 15, in <module>
+    from corrections import TARGET_BOUNDS
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step8_encoder_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step8_encoder_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step8_encoder_tests.py", line 5, in <module>
+    import step8_encoder_audit as audit
+  File "/workspace/student/step8_encoder_audit.py", line 13, in <module>
+    import step6
+  File "/workspace/student/step6.py", line 15, in <module>
+    from corrections import TARGET_BOUNDS
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+======================================================================
+ERROR: step9_gradient_tests (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: step9_gradient_tests
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.8/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/workspace/student/step9_gradient_tests.py", line 5, in <module>
+    import step9_gradient_audit as a
+  File "/workspace/student/step9_gradient_audit.py", line 13, in <module>
+    import step6
+  File "/workspace/student/step6.py", line 15, in <module>
+    from corrections import TARGET_BOUNDS
+  File "/workspace/student/corrections.py", line 15, in <module>
+    import datagenB6 as professor_data
+ModuleNotFoundError: No module named 'datagenB6'
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+FAILED (errors=7)
+

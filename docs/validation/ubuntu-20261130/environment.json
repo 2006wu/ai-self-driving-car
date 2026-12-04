@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "source_branch": "develop",
+  "source_commit": "e5537c03f09e89cc3c90c2479dcae80ec0181ec8",
+  "host": "Ubuntu 25.10 x86_64, Linux 6.17.0-41-generic",
+  "docker": "29.7.2",
+  "compose": "v5.4.0",
+  "changes": "uncommitted Ubuntu compatibility changes",
+  "sha256": {
+    "projects/project3/p3/pipeline.py": "5f471885bef48dd52cbc8dfc7dff38edd3bb2e1e14ad3a9de322f1126337eb66",
+    "projects/project3/p3/evaluation.py": "4505b1fd492334bb2b3eaa5245fe4d0e34415f7635bd10cbb1ec160021088495",
+    "projects/project3/tests/test_baseline.py": "725ee6b419caef316260b9ea74925086194bd74121086f13ee99a96440e98d04",
+    "docker/docker-compose.ubuntu-camera.yaml": "111249f86d6ca91696732965d94867ec75fdda286272b0b7f0ba2fceb41e76e7"
+  }
+}

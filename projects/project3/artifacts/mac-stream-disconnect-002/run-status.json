@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "termination": "frame_limit",
+  "error": null,
+  "cleanup_errors": [],
+  "frames": 300,
+  "camera": false,
+  "display": false,
+  "record": true,
+  "screenshots": 0,
+  "wall_seconds": 14.89376425699811,
+  "cpu_percent_one_core": 103.74364344285833,
+  "application_skipped_frames": 0,
+  "sensor_dropped_frames": null,
+  "frame_drop_scope": "No intentional skipping; upstream buffering/sensor drops unknown.",
+  "simulation_only": true,
+  "physical_control": false,
+  "timing_scope": "e2e excludes export IO; loop includes image/video export; wall also includes source opening/journal",
+  "deadline_scope": "stream open/read caller deadlines; run limit checked between frames",
+  "input_kind": "network_stream"
+}

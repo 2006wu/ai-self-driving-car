@@ -1,0 +1,7 @@
+ Container ai-self-driving-car-compute Running 
+ Container ai-self-driving-car-display Running 
+ Container ai-self-driving-car-compute Waiting 
+ Container ai-self-driving-car-compute Healthy 
+ Container ai-self-driving-car-project3-run-f34c802ad848 Creating 
+ Container ai-self-driving-car-project3-run-f34c802ad848 Created 
+processed 600 frame(s); evidence: artifacts/report3-smoke-20261201/gui

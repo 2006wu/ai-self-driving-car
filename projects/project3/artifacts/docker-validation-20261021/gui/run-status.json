@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "termination": "frame_limit",
+  "error": null,
+  "cleanup_errors": [],
+  "frames": 120,
+  "camera": false,
+  "display": true,
+  "record": false,
+  "screenshots": 0,
+  "wall_seconds": 6.858041127999968,
+  "cpu_percent_one_core": 115.17705049551923,
+  "application_skipped_frames": 0,
+  "sensor_dropped_frames": null,
+  "frame_drop_scope": "No application frame skipping; camera sensor drops unavailable.",
+  "simulation_only": true,
+  "physical_control": false,
+  "timing_scope": "e2e excludes export IO; loop includes image/video export; wall also includes source opening/journal",
+  "deadline_scope": "checked between frames; does not interrupt blocked native capture"
+}

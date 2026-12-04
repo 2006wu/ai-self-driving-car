@@ -1,0 +1,16 @@
+{
+  "calibration": "uncalibrated",
+  "command_count": 4,
+  "counts_per_reason": {
+    "rate_limited": 2,
+    "supervisor_stop": 2
+  },
+  "max_abs_delta_per_tick": {
+    "angular": 0.1,
+    "linear": 0.1
+  },
+  "scope": "offline simulation",
+  "simulation_only": true,
+  "transport": "mock",
+  "units": "body_normalized"
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "name": "tracker-cli",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.tracker_benchmark",
+      "--output",
+      "artifacts/report3-validation-20261130-01/tracker.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "pid-cli",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.pid_sim",
+      "--output",
+      "artifacts/report3-validation-20261130-01/pid.json",
+      "--seed",
+      "0"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "dataset-build",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.control_dataset",
+      "build-sim",
+      "--output",
+      "artifacts/report3-validation-20261130-01/control-dataset",
+      "--controllers",
+      "pid",
+      "--episodes-per-scenario",
+      "8",
+      "--seed",
+      "0"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "dataset-validate",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.control_dataset",
+      "validate",
+      "artifacts/report3-validation-20261130-01/control-dataset"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "dataset-stats",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.control_dataset",
+      "stats",
+      "artifacts/report3-validation-20261130-01/control-dataset"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "ridge-train",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "train",
+      "--dataset",
+      "artifacts/report3-validation-20261130-01/control-dataset",
+      "--model",
+      "ridge",
+      "--output",
+      "artifacts/report3-validation-20261130-01/ridge.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "ridge-offline",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "eval-offline",
+      "--dataset",
+      "artifacts/report3-validation-20261130-01/control-dataset",
+      "--model-file",
+      "artifacts/report3-validation-20261130-01/ridge.json",
+      "--output",
+      "artifacts/report3-validation-20261130-01/ridge-offline.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "ridge-closed-loop",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "eval-closed-loop",
+      "--model-file",
+      "artifacts/report3-validation-20261130-01/ridge.json",
+      "--output",
+      "artifacts/report3-validation-20261130-01/ridge-closed-loop.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "mlp-train",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "train",
+      "--dataset",
+      "artifacts/report3-validation-20261130-01/control-dataset",
+      "--model",
+      "mlp",
+      "--output",
+      "artifacts/report3-validation-20261130-01/mlp.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "mlp-offline",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "eval-offline",
+      "--dataset",
+      "artifacts/report3-validation-20261130-01/control-dataset",
+      "--model-file",
+      "artifacts/report3-validation-20261130-01/mlp.json",
+      "--output",
+      "artifacts/report3-validation-20261130-01/mlp-offline.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "mlp-closed-loop",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.bc_baseline",
+      "eval-closed-loop",
+      "--model-file",
+      "artifacts/report3-validation-20261130-01/mlp.json",
+      "--output",
+      "artifacts/report3-validation-20261130-01/mlp-closed-loop.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "body-mock",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.body_interface",
+      "replay-sim",
+      "--transport",
+      "mock",
+      "--output",
+      "artifacts/report3-validation-20261130-01/body-mock"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "body-dry_run",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.body_interface",
+      "replay-sim",
+      "--transport",
+      "dry_run",
+      "--output",
+      "artifacts/report3-validation-20261130-01/body-dry_run"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "run2-acceptance",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.run2_acceptance",
+      "artifacts/report3-validation-20261130-01/synthetic-session",
+      "--report",
+      "artifacts/report3-validation-20261130-01/synthetic-acceptance.md",
+      "--json",
+      "artifacts/report3-validation-20261130-01/synthetic-acceptance.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "session-export",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.real_session",
+      "to-control-dataset",
+      "artifacts/report3-validation-20261130-01/synthetic-session",
+      "--output",
+      "artifacts/report3-validation-20261130-01/exported-dataset"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "session-export-validate",
+    "command": [
+      "/usr/local/bin/python",
+      "-m",
+      "p3.research.control_dataset",
+      "validate",
+      "artifacts/report3-validation-20261130-01/exported-dataset"
+    ],
+    "exit_code": 0
+  }
+]

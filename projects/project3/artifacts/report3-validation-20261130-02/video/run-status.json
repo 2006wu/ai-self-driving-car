@@ -1,0 +1,27 @@
+{
+  "status": "FAIL",
+  "termination": "ValueError",
+  "error": "selected track must be a visible positive integer ID",
+  "cleanup_errors": [],
+  "frames": 0,
+  "camera": false,
+  "display": false,
+  "record": true,
+  "screenshots": 0,
+  "wall_seconds": 0.09367241698782891,
+  "cpu_percent_one_core": 216.25684754811112,
+  "application_skipped_frames": 0,
+  "sensor_dropped_frames": null,
+  "stream_dropped_frames": 0,
+  "run2_logging": {
+    "version": 1,
+    "clock": "session_elapsed_monotonic"
+  },
+  "operator_stop_time_seconds": null,
+  "stop_recorded_time_seconds": 0.09365807997528464,
+  "frame_drop_scope": "No application frame skipping; camera sensor drops unavailable.",
+  "simulation_only": true,
+  "physical_control": false,
+  "timing_scope": "e2e excludes export IO; loop includes image/video export; wall also includes source opening/journal",
+  "deadline_scope": "checked between frames; does not interrupt blocked native capture"
+}

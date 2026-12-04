@@ -53,9 +53,13 @@ dataB6/
 # External reference material
 # ========================================
 
-# Professor's aJLL reference/development folder.
-# Not required by current runtime.
-external/aJLL/
+# Keep unrelated aJLL reference folders local; include Project 3 references.
+external/aJLL/*
+!external/aJLL/bodyjim/
+!external/aJLL/UI/
+external/aJLL/UI/*
+!external/aJLL/UI/uiviewJLL.py
+!external/aJLL/UI/uiviewJLL1.py
 
 
 # Original downloaded archives.
@@ -83,3 +87,6 @@ projects/project2/modelb6/wheelhouse/
 
 # Local presentation history, backups and private build evidence
 reports/.archive/
+/reports/2609巫承志Report3.pptx
+/reports/2609巫承志Report3.pdf
+/projects/project3/artifacts/run2-comma-20261204/

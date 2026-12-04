@@ -1,0 +1,5 @@
+.venv/
+# Preserve Report 3 run logs with the other evidence.
+!artifacts/**/*.log
+# Extracted copies of the excluded course materials remain local.
+artifacts/validation-20261016/*.docx.txt

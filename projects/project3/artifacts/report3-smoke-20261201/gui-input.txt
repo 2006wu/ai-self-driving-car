@@ -1,0 +1,5 @@
+sent n
+sent r
+sent s
+sent c
+sent q

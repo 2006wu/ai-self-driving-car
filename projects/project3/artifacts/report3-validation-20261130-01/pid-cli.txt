@@ -1,0 +1,13 @@
+scenario        controller  center RMS  distance RMS(m)  safety
+straight_walk   rule           0.0888           0.4339  True
+straight_walk   pid            0.0393           0.3314  True
+turn            rule           0.0893           0.4026  True
+turn            pid            0.0403           0.3250  True
+stop_go         rule           0.0797           0.4338  True
+stop_go         pid            0.0393           0.3356  True
+lateral_step    rule           0.0906           0.4370  True
+lateral_step    pid            0.0463           0.3316  True
+occlusion       rule           0.1252           2.8797  True
+occlusion       pid            0.1181           2.9621  True
+too_close       rule           0.0000           0.8408  True
+too_close       pid            0.0000           0.8408  True

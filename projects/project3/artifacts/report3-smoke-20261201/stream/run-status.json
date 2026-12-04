@@ -1,0 +1,28 @@
+{
+  "status": "FAIL",
+  "termination": "RuntimeError",
+  "error": "stream disconnected",
+  "cleanup_errors": [],
+  "frames": 48,
+  "camera": false,
+  "display": false,
+  "record": false,
+  "screenshots": 0,
+  "wall_seconds": 2.2191526149981655,
+  "cpu_percent_one_core": 113.82127884891271,
+  "application_skipped_frames": 0,
+  "sensor_dropped_frames": null,
+  "stream_dropped_frames": 0,
+  "run2_logging": {
+    "version": 1,
+    "clock": "session_elapsed_monotonic"
+  },
+  "operator_stop_time_seconds": null,
+  "stop_recorded_time_seconds": 2.2191387790371664,
+  "frame_drop_scope": "Latest-frame replacement count; upstream buffering/sensor drops unknown.",
+  "simulation_only": true,
+  "physical_control": false,
+  "timing_scope": "e2e excludes export IO; loop includes image/video export; wall also includes source opening/journal",
+  "deadline_scope": "stream open/read caller deadlines; run limit checked between frames",
+  "input_kind": "network_stream"
+}

@@ -1,14 +1,30 @@
 # ai-self-driving-car
 
-macOS Apple Silicon 上的 openpilot v0.9.1 Docker 編譯與顯示環境。兩個服務均為 linux/amd64 Ubuntu 20.04，由 Docker Desktop 模擬執行。
+所有執行環境統一放在 Docker；Ubuntu 使用 Docker Engine + Compose，macOS 使用 Docker Desktop，不需安裝主機 Python、TensorFlow、ONNX 或本機 `.venv`。
+Ubuntu 首次設定、相機與搬移資料見 [Ubuntu 使用方式](docs/UBUNTU.md)。
+Project 1 使用 compute/display，Project 2 使用 modelb6/agent，Project 3 使用 project3。
+
+```bash
+./scripts/dev.sh build              # 建立全部環境；已有映像時使用快取
+./scripts/dev.sh up                 # 啟動 OpenPilot 與 VNC/noVNC
+./scripts/dev.sh test               # 三個 Project 的容器內檢查與離線測試
+./scripts/dev.sh p3 check
+./scripts/dev.sh agent diagnosis_agent.py --offline
+```
+
+完整指令、資料位置和 Linux 限制見 [Docker 使用方式](docs/DOCKER.md)。
+Project 2/3 為按需啟動的容器，命令完成即退出；不需要常駐空閒 Python 服務。
+
+macOS Apple Silicon 與 Ubuntu x86_64 上的 openpilot v0.9.1 Docker 編譯與顯示環境。compute／display 均為 linux/amd64 Ubuntu 20.04；Ubuntu x86_64 原生執行，Apple Silicon 由 Docker Desktop 模擬。
 
 - compute：Python 3.8、Poetry 1.3.2、SCons 4.4.0、原始碼編譯與 replay。
 - display：Xvfb 1920×1080、Openbox、啟動器、VNC/noVNC。
 - [完整實作紀錄](docs/IMPLEMENTATION.md)
 - [InstallOP 最新需求、實測與清理稽核](docs/INSTALLOP_AUDIT.md)
 - [JLL 原始安裝流程整理（歷史參考）](docs/reference/JLL_INSTALL_REPLAY.md)
+- [Project 3 需求稽核](docs/PROJECT3.md)／[執行與測試](projects/project3/README.md)／[驗收狀態](projects/project3/evidence/STATUS.md)
 - [文件導覽與專案狀態](docs/README.md)
-- [Project 1／Project 2 正式簡報與 PDF](reports/README.md)（2609巫承志Report1／Report2）
+- [Project 1–3 專案總覽、實測證據與簡報定稿](reports/README.md)
 - [Project 2 最新完成狀態與證據](docs/PROJECT2_AUDIT.md)
 - [Project 2 ModelB6 使用方式](projects/project2/modelb6/README.md)／[AI Agent 與離線展示](projects/project2/agent/README.md)
 
@@ -239,14 +255,18 @@ docker compose -f docker/docker-compose.yaml down
 
 ```text
 README.md                  使用說明
-docs/README.md             文件導覽、狀態與歷史紀錄的區分
-reports/                   最新學生報告 PDF、可編輯 PPTX 與 SHA-256 清單
-docs/IMPLEMENTATION.md     實作、修正與驗證紀錄
-docs/INSTALLOP_ASSETS.md   InstallOP.docx 資產來源、hash 與驗證紀錄
-docs/reference/            原始流程與歷史操作參考
-docker/                    Compose、Dockerfiles、entrypoints、啟動器、健康 socket
-scripts/validate-docker.sh 非破壞性的執行環境檢查
-scripts/build-jll-compatible.sh 隔離編譯 JLL 相容版
+docs/                      操作手冊、實驗稽核及 Mac／Ubuntu 驗證紀錄
+reports/                   Project 1–3 定稿 PPTX／PDF、證據索引和 SHA-256 清單
+reports/.archive/          本機簡報歷史、草稿和搬移清單
+docker/                    Compose、Dockerfiles、啟動器與健康檢查服務
+scripts/                   Project 1 replay／display 與 Project 2／3 的 Docker 入口
+projects/project2/modelb6/ ModelB6 訓練、推論與診斷
+projects/project2/agent/   Agent、離線查證與本機匯出
+projects/project3/p3/      YOLO、追蹤、Run2 工具與離線控制
+projects/project3/evidence/ Project 3 驗證紀錄及指令索引
+projects/project3/artifacts/ Project 3 測試輸入、歷史執行結果和本機 Comma 證據
+external/                  講師參考、模型及下載檔的保存位置
+course-materials/         本機課程原始文件
 ```
 
 | Volume / namespace | 用途 |
@@ -255,11 +275,14 @@ scripts/build-jll-compatible.sh 隔離編譯 JLL 相容版
 | replay-data → compute:/data | 本機 replay 資料 |
 | op-socket → /run/openpilot | 自訂健康檢查 socket |
 | op-runtime → /tmp | 官方 VisionIPC socket 與 runtime/cache |
+| modelb6-derived → ModelB6:/derived | 產生的 teacher labels 與衍生訓練資料 |
+| modelb6-output → ModelB6:/output、Agent:/output | 訓練權重與正式匯出證據，Agent 唯讀 |
 | compute 的 IPC/PID namespace | display 共用 msgq shared memory 與程序通知 |
 
 重建 image 不會覆蓋既有 openpilot-repo volume。需要更新 source 時，
 先檢查 volume 裡的 Git 狀態；不要刪 volume 當作更新方法。
-Git remote 為 `origin`；本次整理在 `develop` 分支提交並推送，不自動合併至 `main`。
+Git remote 為 `origin`。搬移工作區時，另依清單帶走本機 Report3、Comma 證據、
+課程資料和 Docker volumes。[交付檔與封存](reports/README.md) · [搬移及還原](docs/UBUNTU.md)
 
 ## 原始 README 對照結果
 
@@ -292,7 +315,13 @@ Taiwan/best Unified 指定工具成功實測，包括來源、數值與單張影
 原始回答保留；結果不代表跨樣本可靠度、自主選工具或駕駛品質驗證。見
 [內容核對](reports/evidence/project2/Agent-Content-Review-20261016.md)及 audit §48。
 
-
-
-分支範圍：`main` 整合 Project 1／Project 2 的程式、文件與正式簡報；
-Project 3 的開發與驗收保留在 `develop`。
+Project 3：YOLO 圖片／影片、kalman_iou／tracker benchmark、MOT/CVAT 匯入及
+`evaluate --trackers all`、latest-frame webcam/network stream、PID 模擬、
+`p3_control_dataset/1.0`、ridge/MLP BC、SafetySupervisor 1.0 m width-based too-close
+stop（不能倒車）、mock/dry-run body interface（watchdog、e-stop latch、rate/accel
+limits）、Run2 匯出／pipeline 量測 checklist、Report 3 圖表工具已完成。
+Mac Docker 293 項和 Ubuntu Docker 294 項皆通過、零跳過，對應不同版本的紀錄。
+Comma 隔離台架已驗證 Run2 的 Wi-Fi／SSH、即時相機、裝置 UI 和模型預測路徑。
+2026-12-05 完成 Report3 定稿。真車綠色路徑疊圖、實車控制、人工標註追蹤準確率
+及手動按鍵驗收仍未驗證。Project 3 的控制程式維持 `simulation_only`。
+[操作指南](projects/project3/README.md) · [驗收狀態](projects/project3/evidence/STATUS.md)
