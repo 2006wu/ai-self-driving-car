@@ -1,0 +1,340 @@
+{
+  "environment": {
+    "python": "3.11.18",
+    "machine": "x86_64",
+    "platform": "Linux-6.17.0-41-generic-x86_64-with-glibc2.36",
+    "providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "packages": {
+      "numpy": "1.26.4",
+      "onnx": "1.17.0",
+      "onnxruntime": "1.20.1",
+      "opencv-python": "4.10.0.84",
+      "psutil": "6.1.1"
+    },
+    "camera": "NOT TESTED: opt-in camera; AVFoundation on macOS, native backend on Linux",
+    "timing_clock": "time.perf_counter monotonic seconds",
+    "source_sha256": {
+      "p3/stream.py": "23df066585ed1b2c54365ad4a3224ddd4060775767d1c4d6f7c5c192fa1d9721",
+      "p3/cli.py": "554090752cae7c3d20c27116238593dec5225edd26d950f60e7cd151b55e7a35",
+      "p3/follow.py": "0aaf591cd1ff7ce6f99fb474091e4ca2a19a8d30427e247aa8ec3c645433e8dc",
+      "p3/detection.py": "e4a8f9e4e910bb14577ce4020d02664b01988a8ad4c1efdbad75f71b38fc46d4",
+      "p3/tracking_eval.py": "e5fd5e2f64240e41ea8ec609aa14c45a1303daed99f1e44e38e7cc39024ae73f",
+      "p3/tracking.py": "827e0091afa072ec32826d8e85e6cf24911675edf5f0f1cc075562d2da978646",
+      "p3/scenarios.py": "18e2681f7fe12375f9c32a906e02230cd3283eb7887a9085ee3d45557b12e514",
+      "p3/evaluation.py": "4505b1fd492334bb2b3eaa5245fe4d0e34415f7635bd10cbb1ec160021088495",
+      "p3/run2.py": "2110dfb93cbd25b4ab144c3f00226e0aa7090d83ccd216e0eea0533dd8555c06",
+      "p3/pipeline.py": "5f471885bef48dd52cbc8dfc7dff38edd3bb2e1e14ad3a9de322f1126337eb66",
+      "p3/geometry.py": "c795e800ed5b871a86817b3eb2dc1c8cfc9612d8cae8523a15c8ded939374712",
+      "p3/__init__.py": "23f5cc596048d5ec33be8f64cfafafb028c50abb2e37443e7209ce80b90a283e"
+    }
+  },
+  "model": {
+    "model_sha256": "bf667e5041e89ffaf1faa17c1ecbcf2d87729a514486a46c1996682342386031",
+    "input": [
+      1,
+      3,
+      416,
+      640
+    ],
+    "output": [
+      1,
+      1392300
+    ],
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "requested_provider": "CPUExecutionProvider",
+    "threads": 1,
+    "classes": {
+      "0": "person",
+      "1": "bicycle",
+      "2": "car",
+      "3": "motorcycle",
+      "4": "airplane",
+      "5": "bus",
+      "6": "train",
+      "7": "truck",
+      "8": "boat",
+      "9": "traffic light",
+      "10": "fire hydrant",
+      "11": "stop sign",
+      "12": "parking meter",
+      "13": "bench",
+      "14": "bird",
+      "15": "cat",
+      "16": "dog",
+      "17": "horse",
+      "18": "sheep",
+      "19": "cow",
+      "20": "elephant",
+      "21": "bear",
+      "22": "zebra",
+      "23": "giraffe",
+      "24": "backpack",
+      "25": "umbrella",
+      "26": "handbag",
+      "27": "tie",
+      "28": "suitcase",
+      "29": "frisbee",
+      "30": "skis",
+      "31": "snowboard",
+      "32": "sports ball",
+      "33": "kite",
+      "34": "baseball bat",
+      "35": "baseball glove",
+      "36": "skateboard",
+      "37": "surfboard",
+      "38": "tennis racket",
+      "39": "bottle",
+      "40": "wine glass",
+      "41": "cup",
+      "42": "fork",
+      "43": "knife",
+      "44": "spoon",
+      "45": "bowl",
+      "46": "banana",
+      "47": "apple",
+      "48": "sandwich",
+      "49": "orange",
+      "50": "broccoli",
+      "51": "carrot",
+      "52": "hot dog",
+      "53": "pizza",
+      "54": "donut",
+      "55": "cake",
+      "56": "chair",
+      "57": "couch",
+      "58": "potted plant",
+      "59": "bed",
+      "60": "dining table",
+      "61": "toilet",
+      "62": "tv",
+      "63": "laptop",
+      "64": "mouse",
+      "65": "remote",
+      "66": "keyboard",
+      "67": "cell phone",
+      "68": "microwave",
+      "69": "oven",
+      "70": "toaster",
+      "71": "sink",
+      "72": "refrigerator",
+      "73": "book",
+      "74": "clock",
+      "75": "vase",
+      "76": "scissors",
+      "77": "teddy bear",
+      "78": "hair drier",
+      "79": "toothbrush"
+    },
+    "load_ms": 46.544223034288734
+  },
+  "input": "/workspace/projects/project3/artifacts/bus.jpg",
+  "input_sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+  "requested_samples": 8,
+  "warmup": 2,
+  "confidence_threshold": 0.3,
+  "source_resolution_override": null,
+  "model_resolution": [
+    640,
+    416
+  ],
+  "metrics": {
+    "preprocess_ms": {
+      "mean": 1.1835611148853786,
+      "median": 0.9362149867229164,
+      "p95": 2.0168134651612486,
+      "std": 0.4561482986168575,
+      "count": 8
+    },
+    "inference_ms": {
+      "mean": 32.68917462992249,
+      "median": 32.009390473831445,
+      "p95": 34.91895756160375,
+      "std": 1.257996183019091,
+      "count": 8
+    },
+    "postprocess_ms": {
+      "mean": 0.8414886251557618,
+      "median": 0.8328209805767983,
+      "p95": 0.9184553491650149,
+      "std": 0.04600904782500918,
+      "count": 8
+    },
+    "capture_or_resize_ms": {
+      "mean": 0.000792744685895741,
+      "median": 0.0008365022949874401,
+      "p95": 0.0011604803148657084,
+      "std": 0.00028846126704087845,
+      "count": 8
+    },
+    "render_ms": {
+      "mean": 0.6041801098035648,
+      "median": 0.6033059908077121,
+      "p95": 0.6335030484478921,
+      "std": 0.01872857158942289,
+      "count": 8
+    },
+    "tracking_ms": {
+      "mean": 0.3253187605878338,
+      "median": 0.355757016222924,
+      "p95": 0.4011968761915341,
+      "std": 0.11205963320775453,
+      "count": 8
+    },
+    "decision_ms": {
+      "mean": 0.0002366214175708592,
+      "median": 0.0002404849510639906,
+      "p95": 0.0003471417585387826,
+      "std": 7.639165877041288e-05,
+      "count": 8
+    },
+    "e2e_ms": {
+      "mean": 35.65438449004432,
+      "median": 34.98986200429499,
+      "p95": 38.51766609295737,
+      "std": 1.595513662644953,
+      "count": 8
+    },
+    "rss_bytes": {
+      "mean": 159551488.0,
+      "median": 160206848.0,
+      "p95": 160206848.0,
+      "std": 1135116.8172483395,
+      "count": 8
+    }
+  },
+  "rss_before_measured_bytes": 122433536,
+  "inference_fps": 30.591166994000396,
+  "file_pipeline_fps": 28.0470414593534,
+  "tracking_enabled": true,
+  "simulated_follow_enabled": false,
+  "cpu_percent_one_core": 112.69290886398228,
+  "application_skipped_frames": 0,
+  "camera_sensor_dropped_frames": null,
+  "person_count": {
+    "mean": 4.0,
+    "median": 4.0,
+    "p95": 4.0,
+    "std": 0.0,
+    "count": 8
+  },
+  "detection_count": {
+    "mean": 5.0,
+    "median": 5.0,
+    "p95": 5.0,
+    "std": 0.0,
+    "count": 8
+  },
+  "objectness_distribution": {
+    "mean": 0.6459954380989075,
+    "median": 0.6487698554992676,
+    "p95": 0.877126157283783,
+    "std": 0.16286382037712016,
+    "count": 40
+  },
+  "scope": "Resident image retrieval + optional source resize + preprocess + inference + postprocess + overlay rendering. Includes optional tracking and simulated decision when enabled. Excludes model load, export IO, GUI display and camera capture. CPU utilization covers measured file-loop wall time including source opening; per-frame E2E excludes opening.",
+  "memory_scope": "Process RSS sampled after each measured frame; not device/GPU memory or continuous peak.",
+  "accuracy": "No labels: precision/recall/mAP NOT EVALUATED",
+  "observations": [
+    {
+      "preprocess_ms": 1.7179999849759042,
+      "inference_ms": 31.98951797094196,
+      "postprocess_ms": 0.8389630238525569,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.0004709581844508648,
+      "render_ms": 0.6461510201916099,
+      "tracking_ms": 0.033392978366464376,
+      "decision_ms": 0.0001200241968035698,
+      "e2e_ms": 35.23460100404918,
+      "rss_bytes": 157585408
+    },
+    {
+      "preprocess_ms": 0.9490189841017127,
+      "inference_ms": 34.306341025512666,
+      "postprocess_ms": 0.9500809828750789,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.000700994860380888,
+      "render_ms": 0.6100139580667019,
+      "tracking_ms": 0.4159000236541033,
+      "decision_ms": 0.00035099219530820847,
+      "e2e_ms": 37.24361798958853,
+      "rss_bytes": 157585408
+    },
+    {
+      "preprocess_ms": 2.1777130314148962,
+      "inference_ms": 35.24882800411433,
+      "postprocess_ms": 0.8330209529958665,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.000992033164948225,
+      "render_ms": 0.5753489676862955,
+      "tracking_ms": 0.3579510375857353,
+      "decision_ms": 0.00017095590010285378,
+      "e2e_ms": 39.20369199477136,
+      "rss_bytes": 160206848
+    },
+    {
+      "preprocess_ms": 0.9210259886458516,
+      "inference_ms": 31.56198700889945,
+      "postprocess_ms": 0.7870550034567714,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.0011919764801859856,
+      "render_ms": 0.6056349957361817,
+      "tracking_ms": 0.35564700374379754,
+      "decision_ms": 0.0001700245775282383,
+      "e2e_ms": 34.24172999802977,
+      "rss_bytes": 160206848
+    },
+    {
+      "preprocess_ms": 0.9466349729336798,
+      "inference_ms": 31.842211028560996,
+      "postprocess_ms": 0.8597220294177532,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.001101987436413765,
+      "render_ms": 0.5949849728494883,
+      "tracking_ms": 0.35586702870205045,
+      "decision_ms": 0.00024097971618175507,
+      "e2e_ms": 34.610069997143,
+      "rss_bytes": 160206848
+    },
+    {
+      "preprocess_ms": 0.9169689728878438,
+      "inference_ms": 32.60308800963685,
+      "postprocess_ms": 0.8326210081577301,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.0009720097295939922,
+      "render_ms": 0.6040429580025375,
+      "tracking_ms": 0.35478500649333,
+      "decision_ms": 0.0002600136213004589,
+      "e2e_ms": 35.3232579655014,
+      "rss_bytes": 160206848
+    },
+    {
+      "preprocess_ms": 0.9133319836109877,
+      "inference_ms": 31.932161014992744,
+      "postprocess_ms": 0.827680982183665,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.00046100467443466187,
+      "render_ms": 0.5946949822828174,
+      "tracking_ms": 0.355115975253284,
+      "decision_ms": 0.0003399909473955631,
+      "e2e_ms": 34.632983966730535,
+      "rss_bytes": 160206848
+    },
+    {
+      "preprocess_ms": 0.9257950005121529,
+      "inference_ms": 32.02926297672093,
+      "postprocess_ms": 0.8027650183066726,
+      "target_state": "tracked",
+      "capture_or_resize_ms": 0.00045099295675754547,
+      "render_ms": 0.6025690236128867,
+      "tracking_ms": 0.37389103090390563,
+      "decision_ms": 0.00023999018594622612,
+      "e2e_ms": 34.7451230045408,
+      "rss_bytes": 160206848
+    }
+  ]
+}

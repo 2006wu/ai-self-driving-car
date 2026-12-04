@@ -1,0 +1,1 @@
+artifacts/report3-smoke-20261201/figures
