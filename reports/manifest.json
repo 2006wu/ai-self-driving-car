@@ -32,18 +32,18 @@
     },
     {
       "path": "reports/2609巫承志Report3.pdf",
-      "page_or_slide_count": 23,
-      "bytes": 868304,
-      "sha256": "48e4a37bd5fd153e928e3a9d252b649a3a5133f94ebe0dd758992a26a122e906",
-      "source_version": "Export checked against the approved Run1–Run2 deck",
+      "page_or_slide_count": 27,
+      "bytes": 1063589,
+      "sha256": "a57300d87ad1c6214186b2323b0712d82a3b7f10586e281bef1c73e7190c2434",
+      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing",
       "local_only": true
     },
     {
       "path": "reports/2609巫承志Report3.pptx",
-      "page_or_slide_count": 23,
-      "bytes": 2311660,
-      "sha256": "3f758fcf72e781226178302b4cc63704f96684124ce5d8d0ce2eafa07c7e9d6b",
-      "source_version": "User-approved Run1–Run2 camera reshoot and layout revision",
+      "page_or_slide_count": 27,
+      "bytes": 2670722,
+      "sha256": "e94cbeac48fccad2771f195d9559da0836b7716be892fd2d3795197410a1d312",
+      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing",
       "local_only": true
     }
   ],
