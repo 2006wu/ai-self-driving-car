@@ -8,9 +8,9 @@ Project 1 建立可編譯、重播和顯示的 OpenPilot 環境。Project 2 用�
 | --- | --- | --- | ---: |
 | Project 1 BUILD | [2609巫承志Report1.pptx](2609巫承志Report1.pptx) | [Report1 PDF](2609巫承志Report1.pdf) | 26 |
 | Project 2 THINK | [2609巫承志Report2.pptx](2609巫承志Report2.pptx) | [Report2 PDF](2609巫承志Report2.pdf) | 38 |
-| Project 3 ACT | [2609巫承志Report3.pptx](2609巫承志Report3.pptx)（本機） | [Report3 PDF](2609巫承志Report3.pdf)（本機） | 23 |
+| Project 3 ACT | [2609巫承志Report3.pptx](2609巫承志Report3.pptx)（本機） | [Report3 PDF](2609巫承志Report3.pdf)（本機） | 27 |
 
-Report1 採用修訂第 12、18、22 頁的版本，Report2 採用確認配色的桌面 v9，Report3 採用 2026-12-05 確認的 Run1–Run2 版，保留重拍的即時相機畫面。Report3 的 PPTX／PDF 和 [Comma 原始量測](../projects/project3/artifacts/run2-comma-20261204/)留在本機，搬移工作區時要一併帶走。原精修版路徑已連到 `reports/` 的定稿。六份交付檔的頁數、大小及 SHA-256 都在[封裝清單](manifest.json)。
+Report1 採用修訂第 12、18、22 頁的版本，Report2 採用確認配色的桌面 v9，Report3 以 2026-12-05 確認的 Run1–Run2 版為基礎，在 Run2 增補 2026-12-06 的 Comma 端 YOLO 與道路影片台架實測。Report3 的 PPTX／PDF 和 [Comma 原始量測](../projects/project3/artifacts/run2-comma-20261204/)留在本機，搬移工作區時要一併帶走。原精修版路徑已連到 `reports/` 的定稿。六份交付檔的頁數、大小及 SHA-256 都在[封裝清單](manifest.json)。
 
 ## Project 1 BUILD｜讓 OpenPilot 能重播及顯示
 
@@ -29,6 +29,7 @@ Report1 採用修訂第 12、18、22 頁的版本，Report2 採用確認配色�
 - **Run1**　保留課程 YOLOv5n flat ONNX 模型，使用 ONNX Runtime CPU，按課程前處理與座標映射呈現偵測結果。Ubuntu Docker 實測的圖片偵測到 4 人，錄製道路片段處理 120 幀且應用程式跳幀為 0。同一張圖片暖機後取樣 8 次，推論中位數 32.01 ms、P95 34.92 ms。[圖片狀態](../projects/project3/artifacts/run2-comma-20261204/run1-image-status.json) · [影片狀態](../projects/project3/artifacts/run2-comma-20261204/run1-video-status.json) · [效能原始數據](../projects/project3/artifacts/run2-comma-20261204/run1-benchmark.json)
 - **Run2**　Comma 使用外部電源並與車輛及馬達控制線分離。現有 sunnypilot 的程序路徑與課程腳本不同，因此使用裝置原生環境，在獨立的參數與訊息空間執行相機、校正、模型和 UI。測試狀態由台架提供，相機影像和模型推論來自實體裝置。重拍定稿畫面的一輪收到 254 筆 `roadCameraState`、214 筆 `modelV2` 更新。[相機、模型與 UI 的重拍量測](../projects/project3/artifacts/run2-comma-20261204/reshoot-03-20261204/measurements.json)
 - **路徑補測**　待機節電時，模型與相機程序所需核心未上線。利用韌體的電源模式切換完成量測後，恢復原本節電狀態，裝置回到平常介面。共取得 168 個獨立影格的模型路徑，每筆包含 33 個預測點，涵蓋 10 秒。台架未進入上路接管狀態，真車綠色路徑疊圖與實際車輛反應仍未驗證。[路徑統計](../projects/project3/artifacts/run2-comma-20261204/attempt-07-path/path-summary.json) · [路徑原始數據](../projects/project3/artifacts/run2-comma-20261204/attempt-07-path/last-model-path.csv)
+- **12 月 6 日 Run2 台架加測**　在 Comma 上用原 YOLOv5n ONNX 模型跑 CPU 推論，測試圖辨識到 4 人，也在即時相機畫面上標出多類別物件。用 Comma 鏡頭拍攝 Mac 播放的道路影片時，6 張畫面都與相同 frame ID 的原生模型路徑配對。每條預測含 33 點，涵蓋 10 秒。這組實驗驗證兩種輸出能在同一影格取得，實車路徑準確度仍未驗證。截圖與原始數據保存在本機。
 - **延伸工程**　追蹤、模擬跟隨、過近停止、PID／行為複製、資料匯出和 mock transport 另有軟體端紀錄，採合成場景或錄製素材，實車控制未驗收。[Ubuntu 軟體短測](../projects/project3/artifacts/report3-smoke-20261201/smoke.txt) · [合成驗收資料](../projects/project3/artifacts/report3-smoke-20261201/synthetic-acceptance.json)
 
 ## 我在 Mac 與 Ubuntu 的實測
