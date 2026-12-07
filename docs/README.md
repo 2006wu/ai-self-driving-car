@@ -48,7 +48,7 @@
 
 ## 版本控制與本機內容
 
-Git 保存學生程式、文件、Report1／2 交付檔及部分課程參考與 Project 3 實驗證據。
-Report3、Comma 原始量測、歷史簡報封存，以及未納入 Git 的講師資料、模型、
+Git 保存學生程式、文件、Report1–3 交付檔及部分課程參考與 Project 3 實驗證據。
+Comma 原始量測、歷史簡報封存，以及未納入 Git 的講師資料、模型、
 canonical exports 和 Docker volumes 隨本機工作區保存。搬機時核對
 [交付檔與封存](../reports/README.md)及[資產還原清單](UBUNTU.md#從-mac-補齊既有進度)。
