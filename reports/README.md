@@ -8,9 +8,9 @@ Project 1 建立可編譯、重播和顯示的 OpenPilot 環境。Project 2 用�
 | --- | --- | --- | ---: |
 | Project 1 BUILD | [2609巫承志Report1.pptx](2609巫承志Report1.pptx) | [Report1 PDF](2609巫承志Report1.pdf) | 26 |
 | Project 2 THINK | [2609巫承志Report2.pptx](2609巫承志Report2.pptx) | [Report2 PDF](2609巫承志Report2.pdf) | 38 |
-| Project 3 ACT | [2609巫承志Report3.pptx](2609巫承志Report3.pptx)（本機） | [Report3 PDF](2609巫承志Report3.pdf)（本機） | 27 |
+| Project 3 ACT | [2609巫承志Report3.pptx](2609巫承志Report3.pptx) | [Report3 PDF](2609巫承志Report3.pdf) | 27 |
 
-Report1 採用修訂第 12、18、22 頁的版本，Report2 採用確認配色的桌面 v9，Report3 以 2026-12-05 確認的 Run1–Run2 版為基礎，在 Run2 增補 2026-12-06 的 Comma 端 YOLO 與道路影片台架實測。Report3 的 PPTX／PDF 和 [Comma 原始量測](../projects/project3/artifacts/run2-comma-20261204/)留在本機，搬移工作區時要一併帶走。原精修版路徑已連到 `reports/` 的定稿。六份交付檔的頁數、大小及 SHA-256 都在[封裝清單](manifest.json)。
+Report1 採用修訂第 12、18、22 頁的版本，Report2 採用確認配色的桌面 v9，Report3 以 2026-12-05 確認的 Run1–Run2 版為基礎，在 Run2 增補 2026-12-06 的 Comma 端 YOLO 與道路影片台架實測。Report3 的 PPTX／PDF 隨 Git 保存。搬移工作區時另行複製本機的 [Comma 原始量測](../projects/project3/artifacts/run2-comma-20261204/)。原精修版路徑已連到 `reports/` 的定稿。六份交付檔的頁數、大小及 SHA-256 都在[封裝清單](manifest.json)。
 
 ## Project 1 BUILD｜讓 OpenPilot 能重播及顯示
 

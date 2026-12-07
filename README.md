@@ -281,7 +281,7 @@ course-materials/         本機課程原始文件
 
 重建 image 不會覆蓋既有 openpilot-repo volume。需要更新 source 時，
 先檢查 volume 裡的 Git 狀態；不要刪 volume 當作更新方法。
-Git remote 為 `origin`。搬移工作區時，另依清單帶走本機 Report3、Comma 證據、
+Git remote 為 `origin`。搬移工作區時，另依清單帶走本機 Comma 原始證據、
 課程資料和 Docker volumes。[交付檔與封存](reports/README.md) · [搬移及還原](docs/UBUNTU.md)
 
 ## 原始 README 對照結果

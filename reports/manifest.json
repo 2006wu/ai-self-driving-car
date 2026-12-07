@@ -35,20 +35,18 @@
       "page_or_slide_count": 27,
       "bytes": 1063589,
       "sha256": "a57300d87ad1c6214186b2323b0712d82a3b7f10586e281bef1c73e7190c2434",
-      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing",
-      "local_only": true
+      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing"
     },
     {
       "path": "reports/2609巫承志Report3.pptx",
       "page_or_slide_count": 27,
       "bytes": 2670722,
       "sha256": "e94cbeac48fccad2771f195d9559da0836b7716be892fd2d3795197410a1d312",
-      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing",
-      "local_only": true
+      "source_version": "2026-12-06 Report3, Comma evidence and series-format closing"
     }
   ],
   "project2_evidence_directory": "reports/evidence/project2",
   "local_history_archive": "reports/.archive/20261016-merged-reports",
   "local_closeout_manifest": "reports/.archive/20261205-project-closeout/archive-manifest.json",
-  "note": "Report1 and Report2 retain the 2026-10-16 packaging fingerprints. Report3 and its closeout archive are retained in the local workspace."
+  "note": "All six final deliverables are tracked in Git. The closeout archive and raw Comma measurements are retained in the local workspace."
 }
