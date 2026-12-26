@@ -12,6 +12,19 @@ The approved PPTX and PDF are indexed in [reports](../../../reports/README.md).
 The original PPTX path in the bench output links to the approved file. Local
 presentation drafts and build files moved to the [closeout archive](../../../reports/.archive/20261205-project-closeout/archive-manifest.json).
 
+## 歷史輸出影片
+
+以下四段無聲疊圖共 278.6 MB，存放在 [Project 3 歷史驗證影片 Release](https://github.com/2006wu/ai-self-driving-car/releases/tag/p3-historical-overlays-20261226)。這些是既有產出。原始輸入、量測、預覽和報告仍在工作區中。
+
+| 原始目錄 | 影片 |
+| --- | --- |
+| [validation-20261016/stability-video](validation-20261016/stability-video/) | [下載 AVI](https://github.com/2006wu/ai-self-driving-car/releases/download/p3-historical-overlays-20261226/validation-20261016-stability-video-overlay.avi) |
+| [validation-20261016/stability-video-final](validation-20261016/stability-video-final/) | [下載 AVI](https://github.com/2006wu/ai-self-driving-car/releases/download/p3-historical-overlays-20261226/validation-20261016-stability-video-final-overlay.avi) |
+| [native-gui](native-gui/) | [下載 AVI](https://github.com/2006wu/ai-self-driving-car/releases/download/p3-historical-overlays-20261226/native-gui-overlay.avi) |
+| [full-video](full-video/) | [下載 AVI](https://github.com/2006wu/ai-self-driving-car/releases/download/p3-historical-overlays-20261226/full-video-overlay.avi) |
+
+[清單](historical-overlays.json)可核對檔案大小、SHA-256 和[來源提交](https://github.com/2006wu/ai-self-driving-car/commit/89e6b3e9f9043053057bd7e31e0d9a637bc98916)。復原舊的檔案布局時，依清單將附件放回對應路徑。
+
 ## Historical snapshots
 
 Existing local evidence was added to git on 2026-11-30 without rerunning experiments.

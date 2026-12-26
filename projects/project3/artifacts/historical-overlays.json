@@ -1,0 +1,29 @@
+{
+  "source_commit": "89e6b3e9f9043053057bd7e31e0d9a637bc98916",
+  "assets": [
+    {
+      "path": "projects/project3/artifacts/validation-20261016/stability-video/overlay.avi",
+      "asset": "validation-20261016-stability-video-overlay.avi",
+      "bytes": 73466834,
+      "sha256": "1111c4816d4649ea5d0abbd58671d98d8cb3e15b3aabcee719421830365fd7c1"
+    },
+    {
+      "path": "projects/project3/artifacts/validation-20261016/stability-video-final/overlay.avi",
+      "asset": "validation-20261016-stability-video-final-overlay.avi",
+      "bytes": 73267402,
+      "sha256": "a1aaf9ef847129785b09781e518b1705bdf74fdb55707e7ebd4c446ccc13a4e3"
+    },
+    {
+      "path": "projects/project3/artifacts/native-gui/overlay.avi",
+      "asset": "native-gui-overlay.avi",
+      "bytes": 65991984,
+      "sha256": "f81becef24b7663bab09a1161dae2ef6797cd9dd6838a79a6100c741de97409f"
+    },
+    {
+      "path": "projects/project3/artifacts/full-video/overlay.avi",
+      "asset": "full-video-overlay.avi",
+      "bytes": 65846598,
+      "sha256": "eb4961c9172047b5fb7cdb1b14af232e45c401fecf320ce6da560bafa50e9527"
+    }
+  ]
+}
