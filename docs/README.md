@@ -54,3 +54,15 @@ canonical exports 和 Docker volumes 隨本機工作區保存。搬機時核對
 [交付檔與封存](../reports/README.md)及[資產還原清單](UBUNTU.md#從-mac-補齊既有進度)。
 
 [原始 README 對照與歷史驗證](reference/ORIGINAL_README_COMPARISON.md)
+
+## 快速瀏覽程式與文件
+
+若只需要閱讀程式和文件，可以用部分複製與 sparse checkout，按需要下載實驗產物：
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/2006wu/ai-self-driving-car.git
+cd ai-self-driving-car
+git sparse-checkout set docker docs scripts projects/project2
+```
+
+需要 Project 3 的完整資料、報告及重現輸入時，執行 `git sparse-checkout disable`，再依對應的操作指南執行。
