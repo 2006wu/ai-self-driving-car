@@ -35,7 +35,7 @@ Historical [107-test validation](validation-20261016/REPORT.md) and
 | Report 3 figures | Implemented; synthetic/offline verified | `tests/test_report3_figures.py`; CSV/Markdown/PNG, missing evidence stays explicit |
 | Real tracking accuracy | NOT TESTED | Human CVAT annotation/review and real multi-person evaluation pending |
 | Run2 target identity continuity | NOT_MEASURED without annotation | Requires reviewed `target_identity` per selected frame; tracker IDs cannot establish person identity |
-| Run2 isolated Comma Wi-Fi/SSH, camera, UI and model | VERIFIED ON BENCH | [Bench measurements](../artifacts/run2-comma-20261204/attempt-04/measurements.json) and [path summary](../artifacts/run2-comma-20261204/attempt-07-path/path-summary.json) |
+| Run2 isolated Comma Wi-Fi/SSH, camera, UI and model | VERIFIED ON BENCH | Bench measurements（本機 `run2-comma-20261204/attempt-04/measurements.json`） and path summary（本機 `run2-comma-20261204/attempt-07-path/path-summary.json`） |
 | Run2 on-road green overlay and vehicle response | NOT VERIFIED | Externally powered bench isolated from vehicle and actuators. See [hardware checklist](../HARDWARE.md) |
 | Physical C2C/comma body control | NOT IMPLEMENTED by design | Separate safety review required; no real transport |
 

@@ -3,3 +3,9 @@
 !artifacts/**/*.log
 # Extracted copies of the excluded course materials remain local.
 artifacts/validation-20261016/*.docx.txt
+
+# Archived overlays restored from the historical GitHub Release.
+/artifacts/full-video/overlay.avi
+/artifacts/native-gui/overlay.avi
+/artifacts/validation-20261016/stability-video/overlay.avi
+/artifacts/validation-20261016/stability-video-final/overlay.avi
