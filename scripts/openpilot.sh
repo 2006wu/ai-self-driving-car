@@ -47,6 +47,19 @@ require_service() {
   "${compose[@]}" up -d "$@"
 }
 
+replay_jll() {
+  local announcement="$1"
+  shift
+  require_service compute display
+  printf '%s\n' "$announcement"
+  "${compose[@]}" exec -e TERM=xterm compute sh -lc \
+    'if [ ! -x tools/replay/replayJLL.compat ]; then
+       echo "Compatible JLL binary missing; run ./scripts/openpilot.sh build-jll-compat" >&2
+       exit 1
+     fi
+     exec tools/replay/replayJLL.compat "$@"' sh "$@"
+}
+
 case "${1:-help}" in
   up)
     require_service compute display
@@ -126,27 +139,13 @@ EOF
       sh "$data_dir" "$route"
     ;;
   replay-jll-demo)
-    require_service compute display
-    echo 'Open the UI in VNC/noVNC first, then the JLL USA demo will start.'
-    "${compose[@]}" exec -e TERM=xterm compute sh -lc \
-      'if [ ! -x tools/replay/replayJLL.compat ]; then
-         echo "Compatible JLL binary missing; run ./scripts/openpilot.sh build-jll-compat" >&2
-         exit 1
-       fi
-       exec tools/replay/replayJLL.compat \
-         --demo --qcam --no-hw-decoder --no-loop -c 1'
+    replay_jll 'Open the UI in VNC/noVNC first, then the JLL USA demo will start.' \
+      --demo --qcam --no-hw-decoder --no-loop -c 1
     ;;
   replay-jll-datac)
-    require_service compute display
-    echo 'Open the UI in VNC/noVNC first, then the JLL Taiwan dataC replay will start.'
-    "${compose[@]}" exec -e TERM=xterm compute sh -lc \
-      'if [ ! -x tools/replay/replayJLL.compat ]; then
-         echo "Compatible JLL binary missing; run ./scripts/openpilot.sh build-jll-compat" >&2
-         exit 1
-       fi
-       exec tools/replay/replayJLL.compat --no-hw-decoder \
-         --data_dir tools/replay/dataC \
-         "8bfda98c9c9e4291|2020-05-11--03-00-57--61"'
+    replay_jll 'Open the UI in VNC/noVNC first, then the JLL Taiwan dataC replay will start.' \
+      --no-hw-decoder --data_dir tools/replay/dataC \
+      "8bfda98c9c9e4291|2020-05-11--03-00-57--61"
     ;;
   help|-h|--help)
     usage
